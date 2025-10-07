@@ -25,34 +25,34 @@ import { Icon } from 'astro-icon/components';
       "logo": "https://www.metelectrical.co.uk/Logo.jpeg",
       "image": "https://www.metelectrical.co.uk/Elec1.webp",
       "telephone": "07464336661",
-      "email": "info@metelectrical.co.uk",
+      "email": "metelectricalservices@outlook.com",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Shepton Mallet",
+        "addressLocality": "Wells",
         "addressRegion": "Somerset",
         "addressCountry": "GB"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "51.1906",
-        "longitude": "-2.5442"
+        "latitude": "51.2070",
+        "longitude": "-2.6470"
       },
       "areaServed": [
         {
           "@type": "City",
-          "name": "Taunton"
+          "name": "Bath"
         },
         {
           "@type": "City", 
-          "name": "Yeovil"
-        },
-        {
-          "@type": "City",
-          "name": "Bridgwater"
-        },
-        {
-          "@type": "City",
           "name": "Frome"
+        },
+        {
+          "@type": "City",
+          "name": "Street"
+        },
+        {
+          "@type": "City",
+          "name": "Midsomer Norton"
         },
         {
           "@type": "City",
@@ -60,11 +60,23 @@ import { Icon } from 'astro-icon/components';
         },
         {
           "@type": "City",
+          "name": "Shepton Mallet"
+        },
+        {
+          "@type": "City",
           "name": "Glastonbury"
         },
         {
           "@type": "City",
-          "name": "Shepton Mallet"
+          "name": "Radstock"
+        },
+        {
+          "@type": "City",
+          "name": "Castle Cary"
+        },
+        {
+          "@type": "City",
+          "name": "Cheddar"
         }
       ],
       "serviceType": [
@@ -87,13 +99,9 @@ import { Icon } from 'astro-icon/components';
         {
           "@type": "EducationalOccupationalCredential", 
           "name": "NAPIT Registered"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "TrustMark Registered"
         }
       ],
-      "openingHours": "Mo-Fr 08:00-18:00, Sa 09:00-17:00",
+      "openingHours": "Mo-Fr 09:00-17:00",
       "priceRange": "££",
       "paymentAccepted": ["Cash", "Bank Transfer", "Card"],
       "currenciesAccepted": "GBP",
@@ -111,18 +119,31 @@ import { Icon } from 'astro-icon/components';
   <body class="min-h-dvh antialiased">
     <header class="w-full bg-black text-white">
       <div class="max-w-7xl mx-auto px-4 py-4">
-        <!-- Top Row: Logo and Contact Actions -->
-        <div class="flex items-center justify-between mb-4">
+        <!-- Single Row: Logo, Navigation, and Contact Actions -->
+        <div class="flex items-center justify-between">
           <a href="/" class="flex items-center gap-3">
-            <img src="/Logo.jpeg" alt="MET Electrical" class="h-20 md:h-24 w-auto" />
+            <img src="/Logo.jpeg" alt="MET Electrical" class="h-16 md:h-20 w-auto" />
             <span class="sr-only">MET Electrical</span>
           </a>
           
+          <!-- Main Navigation -->
+          <nav class="hidden md:flex items-center gap-8">
+            <a href="/" class="text-white/80 hover:text-white hover:text-brand-yellow transition font-medium">Home</a>
+            <a href="/about" class="text-white/80 hover:text-white hover:text-brand-yellow transition font-medium">About</a>
+            <a href="/services" class="text-white/80 hover:text-white hover:text-brand-yellow transition font-medium">Services</a>
+            <a href="/faq" class="text-white/80 hover:text-white hover:text-brand-yellow transition font-medium">FAQ</a>
+            <a href="/contact" class="text-white/80 hover:text-white hover:text-brand-yellow transition font-medium">Contact</a>
+          </nav>
+          
           <!-- Contact Actions -->
           <div class="hidden md:flex items-center gap-3">
-            <a href="tel:07464336661" class="btn-secondary text-sm px-4 py-2">Call 07464 336661</a>
+            <a href="tel:07464336661" class="btn-secondary text-sm px-4 py-2">
+              <Icon name="tabler:phone" class="w-4 h-4 mr-1" />
+              07464 336661
+            </a>
             <a href="https://wa.me/447464336661?text=Hi%20MET%20Electrical%2C%20I%27d%20like%20a%20quote" class="btn bg-green-600 text-white hover:bg-green-500 text-sm px-4 py-2">
-              <Icon name="tabler:brand-whatsapp" class="w-4 h-4 mr-1" /> WhatsApp
+              <Icon name="tabler:brand-whatsapp" class="w-4 h-4 mr-1" /> 
+              WhatsApp +44 7464 336661
             </a>
           </div>
           
@@ -133,40 +154,37 @@ import { Icon } from 'astro-icon/components';
             </button>
           </div>
         </div>
-        
-        <!-- Bottom Row: Centered Navigation -->
-        <nav class="hidden md:flex items-center justify-center gap-8 border-t border-white/10 pt-4">
-          <a href="/about" class="text-white/80 hover:text-white transition font-medium">About</a>
-          <a href="/services" class="text-white/80 hover:text-white transition font-medium">Services</a>
-          <a href="/faq" class="text-white/80 hover:text-white transition font-medium">FAQ</a>
-          <a href="/contact" class="text-white/80 hover:text-white transition font-medium">Contact</a>
-        </nav>
       </div>
 
       <!-- Mobile Menu -->
       <div id="mobile-menu" class="md:hidden hidden bg-black border-t border-white/10">
         <nav class="max-w-6xl mx-auto px-4 py-4 space-y-4">
+          <a href="/" class="block text-white/80 hover:text-white transition py-2">Home</a>
           <a href="/about" class="block text-white/80 hover:text-white transition py-2">About</a>
           <a href="/services" class="block text-white/80 hover:text-white transition py-2">Services</a>
           <a href="/faq" class="block text-white/80 hover:text-white transition py-2">FAQ</a>
           <a href="/contact" class="block text-white/80 hover:text-white transition py-2">Contact</a>
           <a href="tel:07464336661" class="block btn-secondary text-center mb-2">Call 07464 336661</a>
           <a href="https://wa.me/447464336661?text=Hi%20MET%20Electrical%2C%20I%27d%20like%20a%20quote" class="block btn bg-green-600 text-white hover:bg-green-500 text-center">
-            <Icon name="tabler:brand-whatsapp" class="w-5 h-5 mr-1" /> WhatsApp
+            <Icon name="tabler:brand-whatsapp" class="w-5 h-5 mr-1" /> WhatsApp +44 7464 336661
           </a>
         </nav>
       </div>
     </header>
 
     <!-- Emergency Banner -->
-    <div class="bg-red-600 text-white text-center py-2 px-4">
-      <div class="max-w-6xl mx-auto flex items-center justify-center gap-4 text-sm">
-        <Icon name="tabler:alert-circle" class="w-4 h-4 flex-shrink-0" />
-        <span class="font-medium">Electrical Emergency?</span>
-        <span class="hidden sm:inline text-red-100">Same-day response available</span>
-        <a href="tel:07464336661" class="bg-red-700 hover:bg-red-800 px-3 py-1 rounded font-medium transition">
-          Call 07464 336661
-        </a>
+    <div class="bg-red-600 text-white text-center py-3 px-4 shadow-md border-b-2 border-red-700">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-4">
+        <div class="flex items-center gap-3">
+          <Icon name="tabler:alert-circle" class="w-5 h-5 flex-shrink-0 text-yellow-300" />
+          <span class="font-bold text-base uppercase tracking-wide">ELECTRICAL EMERGENCY?</span>
+        </div>
+        <div class="flex flex-col sm:flex-row items-center gap-3">
+          <span class="text-red-100 font-medium">Rapid response across Somerset</span>
+          <a href="tel:07464336661" class="bg-yellow-500 hover:bg-yellow-400 text-black px-5 py-2 rounded font-bold transition-all shadow">
+            CALL NOW: 07464 336661
+          </a>
+        </div>
       </div>
     </div>
 
@@ -191,4 +209,3 @@ import { Icon } from 'astro-icon/components';
     <slot />
   </body>
 </html>
-
