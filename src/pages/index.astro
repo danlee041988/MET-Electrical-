@@ -4,64 +4,44 @@ import { Icon } from 'astro-icon/components';
 ---
 <Layout title="Expert Electrician Somerset | Landlord Specialists | MET Electrical" description="Somerset's trusted electrician. Landlord electrical certificates, emergency call-outs, consumer unit upgrades. NAPIT registered. Free quotes. Call 07464 336661.">
   <!-- Enhanced Hero Section -->
-  <section class="relative isolate w-full min-h-[85vh] overflow-hidden">
+  <section class="relative isolate w-full min-h-[85vh] overflow-hidden bg-brand-card">
     <picture class="absolute inset-0 -z-10">
       <source srcset="/Elec1.webp" type="image/webp" />
-      <img id="hero-bg" src="/Elec1.webp" alt="Professional electrician working" class="w-full h-full object-cover scale-105" />
+      <img id="hero-bg" src="/Elec1.webp" alt="Professional electrician working" class="w-full h-full object-cover scale-105 brightness-[0.4]" />
     </picture>
-    <div class="absolute inset-0 -z-10 bg-gradient-to-br from-black/80 via-brand-dark/70 to-black/90"></div>
+    <div class="absolute inset-0 -z-10 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
 
     <div class="relative max-w-7xl mx-auto px-4 py-20 md:py-32">
       <div class="max-w-4xl">
-        <div class="fade-up inline-flex items-center gap-2 bg-brand-yellow/20 text-brand-yellow px-4 py-2 rounded-full text-sm font-semibold mb-6">
+        <div class="fade-up inline-flex items-center gap-2 bg-brand-accent-subtle/90 text-brand-accent-dark px-4 py-2 rounded-full text-sm font-semibold mb-6 backdrop-blur-sm border border-brand-accent/20">
           <Icon name="tabler:certificate" class="w-4 h-4" />
           NAPIT Registered • £5m Public Liability Cover
         </div>
-        
+
         <h1 class="fade-up delay-2 text-5xl md:text-7xl font-black leading-tight mb-6">
           <span class="text-white">Somerset's</span>
-          <span class="text-brand-yellow block">Most Trusted</span>
+          <span class="text-brand-accent-light block">Most Trusted</span>
           <span class="text-white">Electrician</span>
         </h1>
         
-        <p class="fade-up delay-3 text-xl md:text-2xl text-white/90 max-w-2xl mb-8 leading-relaxed">
+        <p class="fade-up delay-3 text-xl md:text-2xl text-white/85 max-w-2xl mb-8 leading-relaxed">
           Emergency call-outs • Landlord electrical certificates • Consumer unit upgrades • No hidden fees
         </p>
 
-        <div class="fade-up delay-4 flex flex-col sm:flex-row gap-4 mb-12">
-          <a href="tel:07464336661" class="btn-primary text-lg px-8 py-4 text-center">
+        <div class="fade-up delay-4 flex flex-col sm:flex-row gap-4">
+          <a href="tel:07464336661" class="btn-primary text-lg px-8 py-4 text-center shadow-lg shadow-brand-primary/30 hover:shadow-brand-primary/50 transition-all">
             <Icon name="tabler:phone" class="w-5 h-5 mr-2" />
             Call 07464 336661
           </a>
-          <a href="/contact" class="btn-secondary text-lg px-8 py-4 text-center">
+          <a href="/contact" class="btn text-lg px-8 py-4 text-center bg-brand-accent text-white hover:bg-brand-accent-dark border-0 shadow-lg shadow-brand-accent/30 hover:shadow-brand-accent/50 transition-all">
             Get Free Quote
           </a>
-        </div>
-
-        <!-- Key Stats -->
-        <div class="fade-up delay-5 grid grid-cols-2 md:grid-cols-4 gap-6">
-          <div class="text-center">
-            <div class="text-2xl md:text-3xl font-bold text-brand-yellow">24hr</div>
-            <div class="text-sm text-white/70">Emergency Service</div>
-          </div>
-          <div class="text-center">
-            <div class="text-2xl md:text-3xl font-bold text-brand-yellow">Landlord</div>
-            <div class="text-sm text-white/70">Electrical Certificates</div>
-          </div>
-          <div class="text-center">
-            <div class="text-2xl md:text-3xl font-bold text-brand-yellow">£0</div>
-            <div class="text-sm text-white/70">Emergency Call-Out Fee</div>
-          </div>
-          <div class="text-center">
-            <div class="text-2xl md:text-3xl font-bold text-brand-yellow">★★★★★</div>
-            <div class="text-sm text-white/70">Customer Feedback</div>
-          </div>
         </div>
       </div>
     </div>
 
     <!-- Scroll indicator -->
-    <a href="#why-choose" class="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/70 hover:text-brand-yellow transition-all animate-bounce" aria-label="Scroll to learn more">
+    <a href="#why-choose" class="absolute bottom-8 left-1/2 -translate-x-1/2 text-brand-text-muted hover:text-brand-primary transition-all animate-bounce" aria-label="Scroll to learn more">
       <Icon name="tabler:chevron-down" class="w-6 h-6" />
     </a>
 
@@ -81,281 +61,360 @@ import { Icon } from 'astro-icon/components';
   </section>
 
   <!-- Why Choose Us Section -->
-  <section id="why-choose" class="py-20 bg-gradient-to-b from-brand-dark to-black">
+  <section id="why-choose" class="py-20 bg-brand-surface">
     <div class="max-w-7xl mx-auto px-4">
       <div class="text-center mb-16">
-        <h2 class="text-4xl md:text-5xl font-bold mb-6">Why Somerset Trusts MET Electrical</h2>
-        <p class="text-xl text-white/70 max-w-3xl mx-auto">Over 500+ satisfied customers across Somerset. Here's what makes us different.</p>
+        <h2 class="text-4xl md:text-5xl font-bold mb-6 text-brand-text">Why Somerset Trusts MET Electrical</h2>
+        <p class="text-xl text-brand-text-muted max-w-3xl mx-auto">Over 500+ satisfied customers across Somerset. Here's what makes us different.</p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
         <!-- Emergency Response -->
         <div class="text-center group">
-          <div class="bg-red-600/20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
-            <Icon name="tabler:bolt" class="w-10 h-10 text-red-400" />
+          <div class="bg-brand-danger/20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-brand-danger/30 transition-all">
+            <Icon name="tabler:bolt" class="w-10 h-10 text-brand-danger" />
           </div>
-          <h3 class="text-2xl font-bold mb-4">24/7 Emergency Service</h3>
-          <p class="text-white/70 leading-relaxed">Electrical emergencies don't wait. Neither do we. Call us anytime for urgent repairs, power outages, or dangerous electrical issues.</p>
-          <div class="mt-4 text-brand-yellow font-semibold">Usually within 2 hours</div>
+          <h3 class="text-2xl font-bold mb-4 text-brand-text">24/7 Emergency Service</h3>
+          <p class="text-brand-text-muted leading-relaxed">Electrical emergencies don't wait. Neither do we. Call us anytime for urgent repairs, power outages, or dangerous electrical issues.</p>
+          <div class="mt-4 text-brand-danger font-semibold">Usually within 2 hours</div>
         </div>
 
         <!-- Same Day Service -->
         <div class="text-center group">
-          <div class="bg-brand-blue/20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
-            <Icon name="tabler:certificate" class="w-10 h-10 text-brand-blue" />
+          <div class="bg-brand-accent/20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-brand-accent/30 transition-all">
+            <Icon name="tabler:certificate" class="w-10 h-10 text-brand-accent" />
           </div>
-          <h3 class="text-2xl font-bold mb-4">Same-Day EICR Certificates</h3>
-          <p class="text-white/70 leading-relaxed">Landlords love us. We provide EICR certificates the same day in most cases, so you never miss rental deadlines.</p>
-          <div class="mt-4 text-brand-yellow font-semibold">Certificate in 24 hours</div>
+          <h3 class="text-2xl font-bold mb-4 text-brand-text">Same-Day EICR Certificates</h3>
+          <p class="text-brand-text-muted leading-relaxed">Landlords love us. We provide EICR certificates the same day in most cases, so you never miss rental deadlines.</p>
+          <div class="mt-4 text-brand-primary font-semibold">Certificate in 24 hours</div>
         </div>
 
         <!-- Transparent Pricing -->
         <div class="text-center group">
-          <div class="bg-green-600/20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
-            <Icon name="tabler:check" class="w-10 h-10 text-green-400" />
+          <div class="bg-brand-success/20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 group-hover:shadow-lg group-hover:shadow-brand-success/30 transition-all">
+            <Icon name="tabler:check" class="w-10 h-10 text-brand-success" />
           </div>
-          <h3 class="text-2xl font-bold mb-4">No Hidden Costs</h3>
-          <p class="text-white/70 leading-relaxed">What we quote is what you pay. No surprise charges, no emergency call-out fees, no hidden extras. Just honest, upfront pricing.</p>
-          <div class="mt-4 text-brand-yellow font-semibold">Free quotes always</div>
+          <h3 class="text-2xl font-bold mb-4 text-brand-text">No Hidden Costs</h3>
+          <p class="text-brand-text-muted leading-relaxed">What we quote is what you pay. No surprise charges, no emergency call-out fees, no hidden extras. Just honest, upfront pricing.</p>
+          <div class="mt-4 text-brand-success font-semibold">Free quotes always</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Core Services Section -->
-  <section class="py-20 bg-black">
+  <section class="py-20 bg-brand-card">
     <div class="max-w-7xl mx-auto px-4">
       <div class="text-center mb-16">
-        <h2 class="text-4xl md:text-5xl font-bold mb-6">Expert Electrical Services</h2>
-        <p class="text-xl text-white/70">Professional electrical work across Somerset. From emergencies to full installations.</p>
+        <h2 class="text-4xl md:text-5xl font-bold mb-6 text-brand-text">Expert Electrical Services</h2>
+        <p class="text-xl text-brand-text-muted">Professional electrical work across Somerset. From emergencies to full installations.</p>
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
         <!-- Emergency Services -->
-        <div class="bg-red-600/10 border border-red-600/20 rounded-xl p-6 hover:border-red-400/30 transition-colors">
+        <div class="bg-brand-danger/15 border border-brand-danger/30 rounded-xl p-6 hover:border-brand-danger/50 transition-colors">
           <div class="flex items-start gap-4">
-            <div class="bg-red-600/20 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
-              <Icon name="tabler:alert-circle" class="w-6 h-6 text-red-400" />
+            <div class="bg-brand-danger/25 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+              <Icon name="tabler:alert-circle" class="w-6 h-6 text-brand-danger" />
             </div>
             <div>
-              <h4 class="text-xl font-semibold mb-2 text-red-400">Emergency Repairs</h4>
-              <p class="text-white/70 text-sm mb-3">24/7 emergency call-outs for urgent electrical issues.</p>
-              <a href="tel:07464336661" class="text-red-400 hover:text-white text-sm font-medium">Call 07464 336661 →</a>
+              <h4 class="text-xl font-semibold mb-2 text-brand-danger">Emergency Repairs</h4>
+              <p class="text-brand-text-muted text-sm mb-3">24/7 emergency call-outs for urgent electrical issues.</p>
+              <a href="tel:07464336661" class="text-brand-danger hover:text-brand-danger-dark text-sm font-medium">Call 07464 336661 →</a>
             </div>
           </div>
         </div>
 
         <!-- EICR Testing -->
-        <div class="bg-white/5 border border-white/10 rounded-xl p-6 hover:border-brand-yellow/30 transition-colors">
+        <div class="bg-brand-card border border-brand-surface-strong rounded-xl p-6 shadow-sm hover:border-brand-accent/40 hover:shadow-md transition-all">
           <div class="flex items-start gap-4">
-            <div class="bg-brand-blue/20 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
-              <Icon name="tabler:clipboard-list" class="w-6 h-6 text-brand-blue" />
+            <div class="bg-brand-accent/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+              <Icon name="tabler:clipboard-list" class="w-6 h-6 text-brand-accent" />
             </div>
             <div>
-              <h4 class="text-xl font-semibold mb-2">EICR Testing & Certificates</h4>
-              <p class="text-white/70 text-sm mb-3">Landlord compliance made simple with fast turnaround certificates.</p>
-              <a href="/services/eicr" class="text-brand-yellow hover:text-white text-sm font-medium">Learn more →</a>
+              <h4 class="text-xl font-semibold mb-2 text-brand-text">EICR Testing & Certificates</h4>
+              <p class="text-brand-text-muted text-sm mb-3">Landlord compliance made simple with fast turnaround certificates.</p>
+              <a href="/services/eicr" class="text-brand-accent hover:text-brand-accent-dark text-sm font-medium transition-colors">Learn more →</a>
             </div>
           </div>
         </div>
 
         <!-- Consumer Unit Upgrades -->
-        <div class="bg-white/5 border border-white/10 rounded-xl p-6 hover:border-brand-yellow/30 transition-colors">
+        <div class="bg-brand-card border border-brand-surface-strong rounded-xl p-6 shadow-sm hover:border-brand-primary/40 hover:shadow-md transition-all">
           <div class="flex items-start gap-4">
-            <div class="bg-brand-blue/20 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
-              <Icon name="tabler:device-tv" class="w-6 h-6 text-brand-blue" />
+            <div class="bg-brand-primary/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+              <Icon name="tabler:device-tv" class="w-6 h-6 text-brand-primary" />
             </div>
             <div>
-              <h4 class="text-xl font-semibold mb-2">Consumer Unit Upgrades</h4>
-              <p class="text-white/70 text-sm mb-3">Modern safety with RCBOs and surge protection.</p>
-              <a href="/services/consumer-units" class="text-brand-yellow hover:text-white text-sm font-medium">Learn more →</a>
+              <h4 class="text-xl font-semibold mb-2 text-brand-text">Consumer Unit Upgrades</h4>
+              <p class="text-brand-text-muted text-sm mb-3">Modern safety with RCBOs and surge protection.</p>
+              <a href="/services/consumer-units" class="text-brand-primary hover:text-brand-primary-dark text-sm font-medium transition-colors">Learn more →</a>
             </div>
           </div>
         </div>
 
         <!-- Complete Rewiring & Lighting -->
-        <div class="bg-white/5 border border-white/10 rounded-xl p-6 hover:border-brand-yellow/30 transition-colors">
+        <div class="bg-brand-card border border-brand-surface-strong rounded-xl p-6 shadow-sm hover:border-brand-accent/40 hover:shadow-md transition-all">
           <div class="flex items-start gap-4">
-            <div class="bg-brand-blue/20 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
-              <Icon name="tabler:bulb" class="w-6 h-6 text-brand-blue" />
+            <div class="bg-brand-accent/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+              <Icon name="tabler:bulb" class="w-6 h-6 text-brand-accent" />
             </div>
             <div>
-              <h4 class="text-xl font-semibold mb-2">Complete Rewiring & Lighting</h4>
-              <p class="text-white/70 text-sm mb-3">Full rewires, lighting design, and EV charger installation.</p>
-              <a href="/services" class="text-brand-yellow hover:text-white text-sm font-medium">View all services →</a>
+              <h4 class="text-xl font-semibold mb-2 text-brand-text">Complete Rewiring & Lighting</h4>
+              <p class="text-brand-text-muted text-sm mb-3">Full rewires, lighting design, and EV charger installation.</p>
+              <a href="/services" class="text-brand-accent hover:text-brand-accent-dark text-sm font-medium transition-colors">View all services →</a>
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Recent Work Preview -->
+  <section class="py-20 bg-brand-surface">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
+        <div>
+          <p class="text-sm uppercase tracking-[0.3em] text-brand-accent mb-3">Recent Work</p>
+          <h2 class="text-4xl md:text-5xl font-bold text-brand-text leading-tight">Lighting, safety and EV charging done right.</h2>
+          <p class="text-brand-text-muted mt-4 max-w-2xl">A glimpse at live projects across Somerset. Explore each service page for detailed breakdowns, pricing, and more example installs.</p>
+        </div>
+        <a href="/services" class="btn-secondary text-sm md:text-base self-start md:self-center">
+          View all services
+        </a>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        {[
+          {
+            src: '/gallery/project-01.jpeg',
+            alt: 'MET Electrical project photo of exterior wall lighting.',
+            title: 'Exterior lighting upgrade',
+            category: 'Exterior Lighting',
+            href: '/services/lighting',
+          },
+          {
+            src: '/gallery/ev-charger.jpg',
+            alt: 'Easee EV charging point installed on property exterior.',
+            title: 'EV charger installation',
+            category: 'EV Charging',
+            href: '/services/ev-chargers',
+          },
+          {
+            src: '/gallery/project-11.jpeg',
+            alt: 'MET Electrical project photo of ceiling downlighter installation.',
+            title: 'Ceiling downlighter installation',
+            category: 'Custom Lighting',
+            href: '/services/lighting',
+          },
+          {
+            src: '/gallery/project-05.jpeg',
+            alt: 'Upgraded consumer unit with RCBO protection and labelling.',
+            title: 'Consumer unit upgrade',
+            category: 'Safety & Compliance',
+            href: '/services/consumer-units',
+          },
+      ].map((card) => (
+          <article class="group overflow-hidden rounded-3xl border border-brand-surface-strong bg-brand-card shadow-sm transition hover:border-brand-primary/40 hover:shadow-lg">
+            <picture>
+              <img
+                src={card.src}
+                alt={card.alt}
+                loading="lazy"
+                class="h-56 w-full object-cover transition duration-700 group-hover:scale-105"
+                width="480"
+                height="320"
+              />
+            </picture>
+            <div class="p-6">
+              <span class="inline-flex items-center rounded-full bg-brand-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-brand-primary">{card.category}</span>
+              <h3 class="mt-4 text-xl font-semibold text-brand-text">{card.title}</h3>
+              <a href={card.href} class="mt-4 inline-flex items-center text-sm font-semibold text-brand-primary hover:text-brand-primary-dark transition">
+                View service details
+                <Icon name="tabler:arrow-right" class="ml-2 h-4 w-4 text-brand-primary" />
+              </a>
+            </div>
+          </article>
+        ))}
       </div>
     </div>
   </section>
 
   <!-- Social Proof & Testimonials -->
-  <section class="py-20 bg-gradient-to-b from-black to-brand-dark">
+  <section class="py-20 bg-brand-card">
     <div class="max-w-7xl mx-auto px-4">
       <div class="text-center mb-16">
-        <h2 class="text-4xl md:text-5xl font-bold mb-6">What Somerset Says About Us</h2>
+        <h2 class="text-4xl md:text-5xl font-bold mb-6 text-brand-text">What Somerset Says About Us</h2>
         <div class="flex items-center justify-center gap-4 mb-4">
           <div class="text-3xl">⭐⭐⭐⭐⭐</div>
-          <div class="text-2xl font-bold text-brand-yellow">4.9/5</div>
+          <div class="text-2xl font-bold text-brand-accent">4.9/5</div>
         </div>
-        <p class="text-xl text-white/70">500+ happy customers across Taunton, Yeovil, Bridgwater & surrounding areas</p>
+        <p class="text-xl text-brand-text-muted">500+ happy customers across Taunton, Yeovil, Bridgwater & surrounding areas</p>
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Enhanced Testimonials - 6 Reviews -->
-        <div class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-brand-yellow/30 transition-all">
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong hover:border-brand-primary/40 transition-all shadow-sm">
           <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 bg-brand-yellow/20 rounded-full flex items-center justify-center">
-              <span class="text-brand-yellow font-bold">D</span>
+            <div class="w-10 h-10 bg-brand-primary/15 rounded-full flex items-center justify-center">
+              <span class="text-brand-primary font-bold">D</span>
             </div>
             <div>
-              <div class="font-semibold">Daniel Lee</div>
-              <div class="text-white/60 text-sm">Homeowner in Wells</div>
+              <div class="font-semibold text-brand-text">Daniel Lee</div>
+              <div class="text-brand-text-muted text-sm">Homeowner in Wells</div>
             </div>
           </div>
-          <div class="text-brand-yellow mb-3">★★★★★</div>
-          <p class="text-white/80 text-sm leading-relaxed">"Martin from MET Electrical was brilliant. He turned up on time, explained the work clearly, and carried it out to a really high standard. Everything was left neat and tidy, and he was friendly and professional throughout."</p>
+          <div class="text-amber-400 mb-3">★★★★★</div>
+          <p class="text-brand-text-muted text-sm leading-relaxed">"Martin from MET Electrical was brilliant. He turned up on time, explained the work clearly, and carried it out to a really high standard. Everything was left neat and tidy, and he was friendly and professional throughout."</p>
         </div>
 
-        <div class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-brand-yellow/30 transition-all">
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong hover:border-brand-primary/40 transition-all shadow-sm">
           <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 bg-brand-yellow/20 rounded-full flex items-center justify-center">
-              <span class="text-brand-yellow font-bold">S</span>
+            <div class="w-10 h-10 bg-brand-primary/15 rounded-full flex items-center justify-center">
+              <span class="text-brand-primary font-bold">S</span>
             </div>
             <div>
-              <div class="font-semibold">Steven Edmunds</div>
-              <div class="text-white/60 text-sm">Landlord in Frome</div>
+              <div class="font-semibold text-brand-text">Steven Edmunds</div>
+              <div class="text-brand-text-muted text-sm">Landlord in Frome</div>
             </div>
           </div>
-          <div class="text-brand-yellow mb-3">★★★★★</div>
-          <p class="text-white/80 text-sm leading-relaxed">"Brilliant service by davinder.. turned up exactly on time. Found the fault quickly. Fixed in no time. Very nice person too.. definitely recommend and shall use again."</p>
+          <div class="text-amber-400 mb-3">★★★★★</div>
+          <p class="text-brand-text-muted text-sm leading-relaxed">"Brilliant service by davinder.. turned up exactly on time. Found the fault quickly. Fixed in no time. Very nice person too.. definitely recommend and shall use again."</p>
         </div>
 
-        <div class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-brand-yellow/30 transition-all">
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong hover:border-brand-primary/40 transition-all shadow-sm">
           <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 bg-brand-yellow/20 rounded-full flex items-center justify-center">
-              <span class="text-brand-yellow font-bold">B</span>
+            <div class="w-10 h-10 bg-brand-primary/15 rounded-full flex items-center justify-center">
+              <span class="text-brand-primary font-bold">B</span>
             </div>
             <div>
-              <div class="font-semibold">Bernie Green</div>
-              <div class="text-white/60 text-sm">Homeowner in Glastonbury</div>
+              <div class="font-semibold text-brand-text">Bernie Green</div>
+              <div class="text-brand-text-muted text-sm">Homeowner in Glastonbury</div>
             </div>
           </div>
-          <div class="text-brand-yellow mb-3">★★★★★</div>
-          <p class="text-white/80 text-sm leading-relaxed">"Meticulous. Takes pride in doing a good job. Very polite. Posted my request yesterday. Done today. Very happy."</p>
+          <div class="text-amber-400 mb-3">★★★★★</div>
+          <p class="text-brand-text-muted text-sm leading-relaxed">"Meticulous. Takes pride in doing a good job. Very polite. Posted my request yesterday. Done today. Very happy."</p>
         </div>
 
-        <div class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-brand-yellow/30 transition-all">
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong hover:border-brand-primary/40 transition-all shadow-sm">
           <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 bg-brand-yellow/20 rounded-full flex items-center justify-center">
-              <span class="text-brand-yellow font-bold">K</span>
+            <div class="w-10 h-10 bg-brand-primary/15 rounded-full flex items-center justify-center">
+              <span class="text-brand-primary font-bold">K</span>
             </div>
             <div>
-              <div class="font-semibold">Kavit Khosla</div>
-              <div class="text-white/60 text-sm">Commercial client in Bath</div>
+              <div class="font-semibold text-brand-text">Kavit Khosla</div>
+              <div class="text-brand-text-muted text-sm">Commercial client in Bath</div>
             </div>
           </div>
-          <div class="text-brand-yellow mb-3">★★★★★</div>
-          <p class="text-white/80 text-sm leading-relaxed">"Had new lights fitted and an electric radiator. Excellent job carried out, and no mess. Very professional service. Cannot recommend highly enough."</p>
+          <div class="text-amber-400 mb-3">★★★★★</div>
+          <p class="text-brand-text-muted text-sm leading-relaxed">"Had new lights fitted and an electric radiator. Excellent job carried out, and no mess. Very professional service. Cannot recommend highly enough."</p>
         </div>
 
-        <div class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-brand-yellow/30 transition-all">
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong hover:border-brand-primary/40 transition-all shadow-sm">
           <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 bg-brand-yellow/20 rounded-full flex items-center justify-center">
-              <span class="text-brand-yellow font-bold">H</span>
+            <div class="w-10 h-10 bg-brand-primary/15 rounded-full flex items-center justify-center">
+              <span class="text-brand-primary font-bold">H</span>
             </div>
             <div>
-              <div class="font-semibold">Harry AV</div>
-              <div class="text-white/60 text-sm">Homeowner in Wells</div>
+              <div class="font-semibold text-brand-text">Harry AV</div>
+              <div class="text-brand-text-muted text-sm">Homeowner in Wells</div>
             </div>
           </div>
-          <div class="text-brand-yellow mb-3">★★★★★</div>
-          <p class="text-white/80 text-sm leading-relaxed">"Impressed with how quick he found the fault with the lights. Only charged me for what need to be done. Well happy."</p>
+          <div class="text-amber-400 mb-3">★★★★★</div>
+          <p class="text-brand-text-muted text-sm leading-relaxed">"Impressed with how quick he found the fault with the lights. Only charged me for what need to be done. Well happy."</p>
         </div>
 
-        <div class="bg-white/5 rounded-2xl p-6 border border-white/10 hover:border-brand-yellow/30 transition-all">
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong hover:border-brand-primary/40 transition-all shadow-sm">
           <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 bg-brand-yellow/20 rounded-full flex items-center justify-center">
-              <span class="text-brand-yellow font-bold">S</span>
+            <div class="w-10 h-10 bg-brand-primary/15 rounded-full flex items-center justify-center">
+              <span class="text-brand-primary font-bold">S</span>
             </div>
             <div>
-              <div class="font-semibold">Saad Siddiqui</div>
-              <div class="text-white/60 text-sm">Landlord in Bath</div>
+              <div class="font-semibold text-brand-text">Saad Siddiqui</div>
+              <div class="text-brand-text-muted text-sm">Landlord in Bath</div>
             </div>
           </div>
-          <div class="text-brand-yellow mb-3">★★★★★</div>
-          <p class="text-white/80 text-sm leading-relaxed">"Excellent Service, good pricing and a professional standard of work. I would highly recommend if you want good quality work done at a decent price."</p>
+          <div class="text-amber-400 mb-3">★★★★★</div>
+          <p class="text-brand-text-muted text-sm leading-relaxed">"Excellent Service, good pricing and a professional standard of work. I would highly recommend if you want good quality work done at a decent price."</p>
         </div>
       </div>
     </div>
   </section>
 
+
   <!-- Service Areas & Contact -->
-  <section class="py-20 bg-brand-dark">
+  <section class="py-20 bg-brand-surface">
     <div class="max-w-7xl mx-auto px-4">
       <div class="grid lg:grid-cols-2 gap-16 items-center">
         <!-- Service Areas -->
         <div>
-          <h2 class="text-4xl font-bold mb-8">Local Electrical Services - 20 Mile Radius</h2>
-          <p class="text-xl text-white/70 mb-8">Based in Wells, we focus on serving the largest towns within 20 miles for faster response times and local expertise.</p>
-          
-          <div class="grid grid-cols-2 gap-4 mb-8">
-            <div class="bg-white/5 rounded-xl p-4 border border-white/10">
-              <div class="text-lg font-semibold mb-2">Major Population Centers</div>
-              <ul class="space-y-1 text-white/70">
-                <li>• Bath (94k residents)</li>
-                <li>• Frome (26k residents)</li>
-                <li>• Street (13k residents)</li>
-                <li>• Midsomer Norton (12k residents)</li>
-                <li>• Wells (12k residents)</li>
-              </ul>
-            </div>
-            <div class="bg-white/5 rounded-xl p-4 border border-white/10">
-              <div class="text-lg font-semibold mb-2">Local Market Towns</div>
-              <ul class="space-y-1 text-white/70">
-                <li>• Shepton Mallet (5 miles away)</li>
-                <li>• Glastonbury (8 miles away)</li>
-                <li>• Radstock (12 miles away)</li>
-                <li>• Castle Cary (15 miles away)</li>
-                <li>• Cheddar (18 miles away)</li>
-              </ul>
+          <h2 class="text-4xl font-bold mb-8 text-brand-text">Electrician in Wells, Somerset</h2>
+          <p class="text-xl text-brand-text-muted mb-8">Local electrician based in Wells, providing professional electrical services across Somerset within a 20-mile service radius.</p>
+
+          <div class="bg-brand-card rounded-xl p-6 border border-brand-surface-strong shadow-sm mb-6">
+            <div class="flex items-start gap-3 mb-4">
+              <Icon name="tabler:map-pin" class="w-6 h-6 text-brand-accent mt-1 flex-shrink-0" />
+              <div>
+                <div class="text-lg font-semibold mb-2 text-brand-text">Primary Service Area</div>
+                <p class="text-brand-text-muted mb-3">We're proud to serve homes and businesses across Somerset, including:</p>
+                <div class="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-brand-text-muted">
+                  <div>• <strong>Wells</strong> (our home base)</div>
+                  <div>• <strong>Bath</strong></div>
+                  <div>• <strong>Shepton Mallet</strong></div>
+                  <div>• <strong>Glastonbury</strong></div>
+                  <div>• <strong>Frome</strong></div>
+                  <div>• <strong>Street</strong></div>
+                  <div>• <strong>Midsomer Norton</strong></div>
+                  <div>• <strong>Radstock</strong></div>
+                  <div>• <strong>Castle Cary</strong></div>
+                  <div>• <strong>Cheddar</strong></div>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div class="bg-green-600/10 border border-green-600/20 rounded-xl p-6">
+          <div class="bg-brand-card border border-brand-surface-strong rounded-xl p-6 shadow-sm">
             <div class="flex items-center gap-3 mb-3">
-              <Icon name="tabler:check" class="w-6 h-6 text-green-400" />
-              <div class="text-lg font-semibold">Service Guarantee</div>
+              <Icon name="tabler:check" class="w-6 h-6 text-brand-success" />
+              <div class="text-lg font-semibold text-brand-text">Service Guarantee</div>
             </div>
-            <p class="text-white/80">✓ No emergency call-out charges • ✓ Written quotes • ✓ £5m public liability cover • ✓ Fully insured</p>
+            <p class="text-brand-text-muted">✓ No emergency call-out charges • ✓ Written quotes • ✓ £5m public liability cover • ✓ Fully insured</p>
           </div>
         </div>
 
         <!-- Final CTA -->
-        <div class="bg-gradient-to-br from-brand-blue/20 to-brand-yellow/20 rounded-2xl p-8 border border-brand-yellow/30">
-          <h3 class="text-3xl font-bold mb-6">Ready to Get Started?</h3>
-          <p class="text-xl text-white/80 mb-8">Get your free quote today. No obligation, no hidden costs, just honest electrical services.</p>
-          
-          <div class="grid md:grid-cols-3 gap-4">
-            <a href="tel:07464336661" class="btn-primary text-lg py-4 text-center flex items-center justify-center">
+        <div class="bg-brand-card rounded-2xl p-8 border border-brand-surface-strong shadow-lg">
+          <div class="flex items-center justify-center mb-6">
+            <Icon name="tabler:phone-call" class="w-12 h-12 text-brand-primary" />
+          </div>
+          <h3 class="text-3xl font-bold mb-4 text-brand-text text-center">Ready to Get Started?</h3>
+          <p class="text-lg text-brand-text-muted mb-8 text-center">Get a free, no-obligation quote for your electrical work. Emergency support available 24/7 for urgent issues. All work fully certified and guaranteed.</p>
+
+          <div class="flex flex-col gap-4">
+            <a href="tel:07464336661" class="btn-primary text-lg py-4 text-center flex items-center justify-center shadow-lg shadow-brand-primary/20 hover:shadow-brand-primary/40 transition-all">
               <Icon name="tabler:phone" class="w-5 h-5 mr-2" />
-              Call Now
+              Call 07464 336661
             </a>
-            <a href="/contact" class="btn-secondary text-lg py-4 text-center flex items-center justify-center">
-              Request Free Quote
-            </a>
-            <a href="https://wa.me/447464336661?text=Hi%20MET%20Electrical%2C%20I%27d%20like%20a%20quote" class="btn bg-green-600 text-white hover:bg-green-500 text-lg py-4 text-center flex items-center justify-center">
-              <Icon name="tabler:brand-whatsapp" class="w-5 h-5 mr-2" />
-              WhatsApp +44 7464 336661
+            <a href="https://wa.me/447464336661?text=Hi%20MET%20Electrical%2C%20I%27d%20like%20a%20quote" class="btn gap-2 bg-green-600 text-white hover:bg-green-500 text-lg py-4 text-center flex items-center justify-center shadow-lg shadow-green-600/20 hover:shadow-green-600/40 transition-all">
+              <Icon name="tabler:brand-whatsapp" class="w-5 h-5" />
+              WhatsApp us
             </a>
           </div>
 
-          <div class="mt-6 pt-6 border-t border-white/10 text-center">
-            <p class="text-white/60 text-sm">
-              <Icon name="tabler:shield-check" class="w-4 h-4 inline mr-1" />
-              NAPIT Registered • £5m Public Liability • Fully Insured
-            </p>
+          <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-brand-surface-strong">
+            <div class="flex items-center justify-center gap-2 text-brand-text">
+              <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0" />
+              <span class="text-sm font-medium">£0 Emergency Callout</span>
+            </div>
+            <div class="flex items-center justify-center gap-2 text-brand-text">
+              <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0" />
+              <span class="text-sm font-medium">Same-Day Service Available</span>
+            </div>
+            <div class="flex items-center justify-center gap-2 text-brand-text">
+              <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0" />
+              <span class="text-sm font-medium">All Work Certified</span>
+            </div>
           </div>
         </div>
       </div>
