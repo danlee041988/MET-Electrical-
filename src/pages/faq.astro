@@ -3,189 +3,485 @@ import Layout from '../layouts/Layout.astro';
 import { Icon } from 'astro-icon/components';
 ---
 <Layout title="FAQ & Resources | Electrical Help & Advice | MET Electrical" description="Frequently asked questions about electrical services, emergency procedures, and electrical safety advice for Somerset homeowners and landlords.">
-  <main class="max-w-6xl mx-auto px-4 py-16">
-    <div class="text-center mb-12">
-      <h1 class="text-3xl md:text-4xl font-bold">FAQ & Resources</h1>
-      <p class="mt-4 text-white/70 max-w-2xl mx-auto">Common questions about electrical services, safety advice, and useful resources for homeowners and landlords in Somerset.</p>
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-brand-primary via-brand-primary-dark to-brand-accent py-20">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-6 text-white border border-white/20">
+        <Icon name="tabler:help-circle" class="w-4 h-4" />
+        Got Questions? We've Got Answers
+      </div>
+      <h1 class="text-4xl md:text-6xl font-black text-white mb-6">Frequently Asked Questions</h1>
+      <p class="text-xl text-white/90 max-w-3xl mx-auto">Everything you need to know about electrical services, safety, and working with MET Electrical in Somerset.</p>
     </div>
+  </section>
 
-    <!-- Emergency Section -->
-    <div class="bg-red-600/20 border border-red-600/40 rounded-lg p-6 mb-12">
-      <div class="flex items-start gap-4">
-        <Icon name="tabler:alert-circle" class="w-8 h-8 text-red-400 flex-shrink-0 mt-1" />
-        <div>
-          <h2 class="text-xl font-bold text-red-300 mb-3">Electrical Emergency?</h2>
-          <p class="text-red-200 mb-4">If you experience any of these issues, turn off the main power and call immediately:</p>
-          <ul class="text-red-200 text-sm space-y-1 mb-4">
-            <li>• Burning smells from electrical equipment</li>
-            <li>• Sparks or electrical arcing</li>
-            <li>• Electric shocks from appliances</li>
-            <li>• Complete power loss with no obvious cause</li>
-          </ul>
-          <a href="tel:07464336661" class="btn bg-red-600 text-white hover:bg-red-500">
-            <Icon name="tabler:phone" class="w-4 h-4 mr-1" />
-            Emergency: 07464 336661
-          </a>
+  <main class="max-w-7xl mx-auto px-4 py-16">
+    <!-- Search/Filter Section -->
+    <div class="mb-12">
+      <div class="bg-brand-card rounded-2xl border border-brand-surface-strong p-8 text-center">
+        <h2 class="text-2xl font-bold mb-4 text-brand-text">Looking for something specific?</h2>
+        <p class="text-brand-text-muted mb-6">Browse our FAQ categories below or contact us directly for personalized help.</p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="#pricing" class="btn-secondary text-sm">Pricing & Payment</a>
+          <a href="#general" class="btn-secondary text-sm">General Questions</a>
+          <a href="#eicr" class="btn-secondary text-sm">EICR Testing</a>
+          <a href="#consumer-units" class="btn-secondary text-sm">Consumer Units</a>
+          <a href="#ev-charging" class="btn-secondary text-sm">EV Charging</a>
+          <a href="#safety" class="btn-secondary text-sm">Safety & Troubleshooting</a>
         </div>
       </div>
     </div>
 
-    <div class="grid lg:grid-cols-3 gap-12">
+    <div class="grid lg:grid-cols-3 gap-8">
       <!-- Main FAQ Content -->
-      <div class="lg:col-span-2 space-y-8">
-        
+      <div class="lg:col-span-2 space-y-10">
+
+        <!-- Pricing & Payment -->
+        <section id="pricing">
+          <div class="flex items-center gap-3 mb-6 pb-4 border-b-2 border-brand-primary">
+            <div class="bg-brand-primary/10 p-3 rounded-lg">
+              <Icon name="tabler:credit-card" class="w-6 h-6 text-brand-primary" />
+            </div>
+            <h2 class="text-3xl font-bold text-brand-text">Pricing & Payment</h2>
+          </div>
+
+          <div class="space-y-3">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                How do you charge - hourly or fixed price?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">We provide fixed-price quotes for most jobs, so you know exactly what you'll pay before we start. No surprises, no hidden costs.</p>
+                <p>For diagnostic work or complex troubleshooting where the scope isn't clear upfront, we may charge an hourly rate, but we'll always discuss this with you first and provide an estimate.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                What payment methods do you accept?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p>We accept bank transfer, cash, and most major debit/credit cards. Payment is typically due upon completion of work. For larger projects, we may arrange a deposit and final payment schedule.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Is there a call-out charge?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">No! We don't charge emergency call-out fees. Whether it's 2pm or 2am, you pay for the work, not for us showing up.</p>
+                <p>This is part of our commitment to transparent, honest pricing - especially important during stressful emergency situations.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Do you offer payment plans for large jobs?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p>For larger projects like full rewires or extensive upgrades, we can arrange a payment schedule with a deposit upfront and staged payments as work progresses. Contact us to discuss options that work for your budget.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- Warranty & Guarantees -->
+        <section id="warranty">
+          <div class="flex items-center gap-3 mb-6 pb-4 border-b-2 border-brand-success">
+            <div class="bg-brand-success/10 p-3 rounded-lg">
+              <Icon name="tabler:shield-check" class="w-6 h-6 text-brand-success" />
+            </div>
+            <h2 class="text-3xl font-bold text-brand-text">Warranty & Guarantees</h2>
+          </div>
+
+          <div class="space-y-3">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Do you guarantee your work?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Absolutely. All our work is fully guaranteed and backed by our NAPIT registration. We take pride in getting it right the first time.</p>
+                <p>Every job comes with certification where required, and we're always just a phone call away if you have any concerns.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                What warranty period do you provide?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">We provide a 12-month warranty on all labor. Parts and equipment are covered by the manufacturer's warranty, which we'll provide details of.</p>
+                <p>If something goes wrong within the warranty period that's related to our work, we'll put it right at no cost to you.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                What happens if something goes wrong after the job?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Call us immediately. If the issue is related to our work, we'll return to fix it at no charge during the warranty period.</p>
+                <p>We're also covered by £5m public liability insurance for your complete peace of mind.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
         <!-- General Questions -->
-        <section>
-          <h2 class="text-2xl font-bold mb-6 flex items-center gap-2">
-            <Icon name="tabler:help" class="w-6 h-6 text-brand-yellow" />
-            General Questions
-          </h2>
-          
-          <div class="space-y-4">
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+        <section id="general">
+          <div class="flex items-center gap-3 mb-6 pb-4 border-b-2 border-brand-accent">
+            <div class="bg-brand-accent/10 p-3 rounded-lg">
+              <Icon name="tabler:help-circle" class="w-6 h-6 text-brand-accent" />
+            </div>
+            <h2 class="text-3xl font-bold text-brand-text">General Questions</h2>
+          </div>
+
+          <div class="space-y-3">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 How quickly can you respond to emergencies?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>We aim to respond to electrical emergencies within 2 hours across our Somerset service area. For non-emergency work, we typically arrange visits within the next working day. Planned projects are scheduled at a time that suits you.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">We aim to respond to electrical emergencies within 2 hours across our Somerset service area. For non-emergency work, we typically arrange visits within the next working day.</p>
+                <p>Planned projects are scheduled at a time that suits you, with flexible booking options including evenings and weekends where possible.</p>
               </div>
             </details>
 
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Can you complete work in one visit?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">In most cases, yes! We carry a well-stocked van and aim to complete jobs on the first visit wherever possible.</p>
+                <p>For larger projects or specialist work requiring specific parts, we'll let you know upfront if multiple visits are needed and provide a clear timeline.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Do I need to be home during the work?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">For most jobs, yes - we'll need access to your property and may have questions during the work. However, if you have a trusted neighbour or key holder, we can work with them present instead.</p>
+                <p>For landlords, we can coordinate directly with tenants to minimize disruption.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 What areas do you cover?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>We're based in Wells and serve all of Somerset including Taunton, Yeovil, Bridgwater, Frome, Shepton Mallet, Glastonbury and surrounding areas. Contact us to confirm coverage for your specific location.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">We're based in Wells and serve all of Somerset within a 20-mile radius, including Bath, Frome, Shepton Mallet, Glastonbury, Street, Radstock, Midsomer Norton, Castle Cary, and Cheddar.</p>
+                <p>Contact us to confirm coverage for your specific location - we may be able to accommodate areas slightly outside our usual range for larger projects.</p>
               </div>
             </details>
 
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
-                Do you provide written quotes?
-              </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>Yes, all quotes are provided in writing with transparent pricing. We believe in no hidden costs and will explain exactly what work is required and why.</p>
-              </div>
-            </details>
-
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 Are you insured and qualified?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>Yes, we're fully qualified (18th Edition City & Guilds), NAPIT registered, and carry £5m public liability insurance. DBS checks available on request.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Yes - we're fully qualified (18th Edition City & Guilds), NAPIT registered, and carry £5m public liability insurance.</p>
+                <p>We're also DBS checked, which is important for working in homes and with vulnerable customers. Copies of our certifications are available on request.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Do I need permits for electrical work?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Most electrical work requires Building Control notification under Part P of the Building Regulations. As a NAPIT-registered electrician, we handle all necessary notifications and certifications automatically.</p>
+                <p>You don't need to worry about paperwork - we take care of everything and provide you with the required certificates when the job is complete.</p>
               </div>
             </details>
           </div>
         </section>
 
-        <!-- EICR Questions -->
-        <section>
-          <h2 class="text-2xl font-bold mb-6 flex items-center gap-2">
-            <Icon name="tabler:clipboard-list" class="w-6 h-6 text-brand-yellow" />
-            EICR Testing
-          </h2>
-          
-          <div class="space-y-4">
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+        <!-- EICR Testing -->
+        <section id="eicr">
+          <div class="flex items-center gap-3 mb-6 pb-4 border-b-2 border-brand-primary">
+            <div class="bg-brand-primary/10 p-3 rounded-lg">
+              <Icon name="tabler:clipboard-check" class="w-6 h-6 text-brand-primary" />
+            </div>
+            <h2 class="text-3xl font-bold text-brand-text">EICR Testing</h2>
+          </div>
+
+          <div class="space-y-3">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 How often do landlords need an EICR?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>Private rental properties must have a valid EICR renewed every 5 years, or upon change of tenancy if more than 5 years old. This is a legal requirement under The Electrical Safety Standards in the Private Rented Sector (England) Regulations 2020.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Private rental properties must have a valid EICR renewed every 5 years, or upon change of tenancy if more than 5 years old.</p>
+                <p>This is a legal requirement under The Electrical Safety Standards in the Private Rented Sector (England) Regulations 2020. Failure to comply can result in fines of up to £30,000.</p>
               </div>
             </details>
 
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 How long does an EICR take?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>Typically 2-4 hours for an average home, depending on size and complexity. Larger properties or those with complex electrical systems may take longer. We provide same-day certificates when possible.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Typically 2-4 hours for an average home, depending on size and complexity. Larger properties or those with complex electrical systems may take longer.</p>
+                <p>We provide same-day certificates in most cases, so you're never left waiting for the paperwork you need.</p>
               </div>
             </details>
 
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 What happens if my EICR fails?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>We'll provide a detailed report of any issues found. Many problems can be fixed on the same visit, allowing for immediate re-certification. We'll explain all issues in plain English and provide cost estimates for any required work.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">We'll provide a detailed report of any issues found, categorized by severity (C1, C2, C3). Many problems can be fixed on the same visit, allowing for immediate re-certification.</p>
+                <p>We'll explain all issues in plain English and provide cost estimates for any required work. Our goal is to get you compliant quickly and affordably.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Do homeowners need EICRs?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">While not legally required for owner-occupied homes, it's recommended every 10 years or when buying/selling a property. An EICR provides peace of mind and can identify potential safety issues before they become dangerous.</p>
+                <p>If you're selling, having a recent EICR can reassure buyers and potentially speed up the sale process.</p>
               </div>
             </details>
           </div>
         </section>
 
-        <!-- Consumer Unit Questions -->
-        <section>
-          <h2 class="text-2xl font-bold mb-6 flex items-center gap-2">
-            <Icon name="tabler:device-tv" class="w-6 h-6 text-brand-yellow" />
-            Consumer Units
-          </h2>
-          
-          <div class="space-y-4">
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+        <!-- Consumer Units -->
+        <section id="consumer-units">
+          <div class="flex items-center gap-3 mb-6 pb-4 border-b-2 border-brand-primary">
+            <div class="bg-brand-primary/10 p-3 rounded-lg">
+              <Icon name="tabler:device-tv" class="w-6 h-6 text-brand-primary" />
+            </div>
+            <h2 class="text-3xl font-bold text-brand-text">Consumer Units & Fuse Boxes</h2>
+          </div>
+
+          <div class="space-y-3">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 When should I upgrade my consumer unit?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>Consider upgrading if you have an old fuse box with wire fuses, no RCD protection, frequent tripping, or a unit over 15 years old. Modern consumer units with RCBOs provide much better protection.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Consider upgrading if you have:</p>
+                <ul class="list-disc list-inside space-y-1 mb-3">
+                  <li>An old fuse box with wire fuses instead of circuit breakers</li>
+                  <li>No RCD (Residual Current Device) protection</li>
+                  <li>Frequent tripping or electrical issues</li>
+                  <li>A unit over 15 years old</li>
+                  <li>Plans to add new circuits (EV charger, extension, etc.)</li>
+                </ul>
+                <p>Modern consumer units with RCBOs provide much better protection and convenience.</p>
               </div>
             </details>
 
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 What's the difference between RCDs and RCBOs?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>RCDs protect multiple circuits, while RCBOs provide individual protection per circuit. With RCBOs, if one circuit has a fault, only that circuit trips - not your entire home. This provides better convenience and safety.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3"><strong>RCDs</strong> (Residual Current Devices) protect multiple circuits at once. If one circuit has a fault, all circuits on that RCD will trip, potentially leaving you without power in multiple rooms.</p>
+                <p><strong>RCBOs</strong> (Residual Current Circuit Breakers with Overcurrent protection) provide individual protection per circuit. If one circuit has a fault, only that circuit trips - not your entire home. This provides better convenience, easier fault-finding, and improved safety.</p>
               </div>
             </details>
 
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 How long will I be without power during an upgrade?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>Most consumer unit upgrades are completed in 4-6 hours. We work efficiently to minimise disruption and restore power as quickly as possible, typically within the same visit.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Most consumer unit upgrades are completed in 4-6 hours. We work efficiently to minimize disruption and restore power as quickly as possible, typically within the same day.</p>
+                <p>We'll discuss timing with you beforehand so you can plan accordingly - charge devices, coordinate fridge/freezer access, etc.</p>
               </div>
             </details>
           </div>
         </section>
 
-        <!-- Safety Questions -->
-        <section>
-          <h2 class="text-2xl font-bold mb-6 flex items-center gap-2">
-            <Icon name="tabler:shield-check" class="w-6 h-6 text-brand-yellow" />
-            Electrical Safety
-          </h2>
-          
-          <div class="space-y-4">
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+        <!-- EV Charging -->
+        <section id="ev-charging">
+          <div class="flex items-center gap-3 mb-6 pb-4 border-b-2 border-brand-success">
+            <div class="bg-brand-success/10 p-3 rounded-lg">
+              <Icon name="tabler:charging-pile" class="w-6 h-6 text-brand-success" />
+            </div>
+            <h2 class="text-3xl font-bold text-brand-text">EV Charger Installation</h2>
+          </div>
+
+          <div class="space-y-3">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                How long does EV charger installation take?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Most EV charger installations take 3-4 hours, depending on the distance from your consumer unit to the charging point location.</p>
+                <p>If your consumer unit needs upgrading first, this may extend the installation time, but we'll discuss this during the survey and give you an accurate timeline.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                What types of chargers do you install?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">We install all major EV charger brands including Easee, Zappi, Ohme, and Wallbox. We can advise on the best option for your needs, whether that's smart charging, solar integration, or load balancing.</p>
+                <p>Most home chargers are 7kW, which fully charges an average EV overnight. We'll help you choose the right charger for your vehicle and usage patterns.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Do I need special wiring for an EV charger?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Yes - EV chargers require a dedicated circuit with appropriate cable sizing and protection. We'll run a new circuit from your consumer unit to the charger location, ensuring it meets all safety standards.</p>
+                <p>Your consumer unit must also have sufficient capacity. We conduct a full survey before installation to ensure your electrical system can safely support an EV charger.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Are there grants available for EV chargers?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">The OZEV grant for homeowners has ended, but there are still grants available for rental properties and flats. We can advise on current schemes and help with applications where applicable.</p>
+                <p>Even without grants, EV chargers remain cost-effective, especially with smart tariffs that charge your car overnight at cheaper electricity rates.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <!-- Safety & Troubleshooting -->
+        <section id="safety">
+          <div class="flex items-center gap-3 mb-6 pb-4 border-b-2 border-brand-danger">
+            <div class="bg-brand-danger/10 p-3 rounded-lg">
+              <Icon name="tabler:alert-triangle" class="w-6 h-6 text-brand-danger" />
+            </div>
+            <h2 class="text-3xl font-bold text-brand-text">Safety & Troubleshooting</h2>
+          </div>
+
+          <div class="space-y-3">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Why are my lights flickering?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Flickering lights can be caused by:</p>
+                <ul class="list-disc list-inside space-y-1 mb-3">
+                  <li>Loose bulbs or connections</li>
+                  <li>Faulty light switches or dimmer switches</li>
+                  <li>Loose wiring in the circuit</li>
+                  <li>Overloaded circuits</li>
+                  <li>Problems with your electrical supply</li>
+                </ul>
+                <p>If tightening bulbs doesn't help, call us to investigate. Flickering can indicate dangerous loose connections that need immediate attention.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 What should I do if my RCD keeps tripping?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>Don't ignore it! First, unplug all appliances and try resetting. If it stays on, plug appliances back in one at a time to identify the faulty item. If it trips with nothing connected, call an electrician immediately as this indicates a wiring fault.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Don't ignore it! First, unplug all appliances and try resetting the RCD. If it stays on, plug appliances back in one at a time to identify the faulty item.</p>
+                <p>If the RCD trips with nothing connected, or you can't identify the problem, call an electrician immediately as this indicates a wiring fault that could be dangerous.</p>
               </div>
             </details>
 
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                Why does my circuit breaker keep tripping?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Circuit breakers trip when they detect an overload or fault. Common causes include:</p>
+                <ul class="list-disc list-inside space-y-1 mb-3">
+                  <li>Too many high-power appliances on one circuit</li>
+                  <li>Faulty appliances with internal short circuits</li>
+                  <li>Damaged wiring in the circuit</li>
+                  <li>Moisture ingress in outdoor sockets</li>
+                  <li>Aging breaker that needs replacement</li>
+                </ul>
+                <p>We can identify the cause and provide solutions, whether that's redistributing load, repairing wiring, or upgrading your consumer unit.</p>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
+                What is a GFCI outlet and where do I need one?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
+              </summary>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">In the UK, we call these RCD sockets. They provide protection from electrical shock in areas with moisture by immediately cutting power if they detect a fault.</p>
+                <p class="mb-3">RCD protection is required for:</p>
+                <ul class="list-disc list-inside space-y-1">
+                  <li>Bathrooms and wet rooms</li>
+                  <li>Kitchens within 2 meters of a sink</li>
+                  <li>Outdoor sockets and lighting</li>
+                  <li>Garages and sheds</li>
+                  <li>Any socket that might be used with outdoor equipment</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 Can I do electrical work myself?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>Some basic work like changing light bulbs and replacing like-for-like accessories is allowed. However, most electrical work requires notification to Building Control and should be done by a qualified electrician for safety and legal compliance.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3">Very limited work is allowed: changing light bulbs, lampshades, and replacing like-for-like accessories (switches, sockets) in some circumstances.</p>
+                <p>Most electrical work is "notifiable" under Building Regulations Part P and must be done by a qualified electrician or notified to Building Control. This includes adding new circuits, moving sockets, installing outdoor lighting, and any work in bathrooms.</p>
+                <p>DIY electrical work can be dangerous, void insurance, and affect property values. Always use a qualified electrician for safety and legal compliance.</p>
               </div>
             </details>
 
-            <details class="bg-white/5 rounded-lg border border-white/10">
-              <summary class="p-4 font-semibold cursor-pointer hover:bg-white/5 transition">
+            <details class="group bg-brand-card rounded-xl border border-brand-surface-strong overflow-hidden hover:border-brand-primary/40 transition-all">
+              <summary class="p-5 font-semibold cursor-pointer hover:bg-brand-surface/30 transition flex items-center justify-between text-brand-text">
                 How often should electrical installations be tested?
+                <Icon name="tabler:chevron-down" class="w-5 h-5 text-brand-text-muted group-open:rotate-180 transition-transform" />
               </summary>
-              <div class="px-4 pb-4 text-white/80 text-sm">
-                <p>Domestic properties: every 10 years for owner-occupied, 5 years for rentals. Commercial properties: every 5 years, or 3 years for high-risk environments. More frequent testing may be required for older installations.</p>
+              <div class="px-5 pb-5 text-brand-text-muted leading-relaxed border-t border-brand-surface-strong pt-4">
+                <p class="mb-3"><strong>Domestic properties:</strong></p>
+                <ul class="list-disc list-inside space-y-1 mb-3">
+                  <li>Owner-occupied: Every 10 years</li>
+                  <li>Rental properties: Every 5 years (legal requirement)</li>
+                  <li>Change of occupancy: If no test in last 5 years</li>
+                </ul>
+                <p class="mb-3"><strong>Commercial properties:</strong></p>
+                <ul class="list-disc list-inside space-y-1">
+                  <li>Offices/shops: Every 5 years</li>
+                  <li>Industrial/high-risk: Every 3 years</li>
+                  <li>Construction sites: Every 3 months</li>
+                </ul>
               </div>
             </details>
           </div>
@@ -194,89 +490,131 @@ import { Icon } from 'astro-icon/components';
 
       <!-- Sidebar -->
       <div class="space-y-6">
-        <!-- Quick Contact -->
-        <div class="bg-brand-blue/10 rounded-lg p-6 border border-brand-blue/20">
-          <h3 class="text-xl font-bold mb-4">Still Have Questions?</h3>
-          <p class="text-white/70 mb-4 text-sm">Get in touch for expert electrical advice.</p>
+        <!-- Quick Contact Card -->
+        <div class="bg-gradient-to-br from-brand-primary to-brand-primary-dark rounded-2xl p-6 text-white sticky top-4">
+          <div class="text-center mb-6">
+            <div class="inline-flex items-center justify-center w-16 h-16 bg-white/10 backdrop-blur-sm rounded-full mb-4">
+              <Icon name="tabler:phone-call" class="w-8 h-8" />
+            </div>
+            <h3 class="text-2xl font-bold mb-2">Still Have Questions?</h3>
+            <p class="text-white/90 text-sm">Get expert electrical advice from our friendly team</p>
+          </div>
+
           <div class="space-y-3">
-            <a href="tel:07464336661" class="block w-full btn-primary text-center">Call 07464 336661</a>
-            <a href="/contact" class="block w-full btn-secondary text-center">Contact Form</a>
-            <a href="https://wa.me/447464336661?text=Hi%2C%20I%20have%20a%20question" class="block w-full btn bg-green-600 text-white hover:bg-green-500 text-center">
-              <Icon name="tabler:brand-whatsapp" class="w-4 h-4 mr-1" /> WhatsApp +44 7464 336661
+            <a href="tel:07464336661" class="flex items-center justify-center gap-2 w-full btn bg-white text-brand-primary hover:bg-white/90 font-semibold">
+              <Icon name="tabler:phone" class="w-4 h-4" />
+              Call 07464 336661
             </a>
+            <a href="https://wa.me/447464336661?text=Hi%2C%20I%20have%20a%20question" class="flex items-center justify-center gap-2 w-full btn bg-green-600 text-white hover:bg-green-500">
+              <Icon name="tabler:brand-whatsapp" class="w-4 h-4" />
+              WhatsApp us
+            </a>
+            <a href="/contact" class="flex items-center justify-center w-full btn bg-white/10 backdrop-blur-sm text-white hover:bg-white/20 border border-white/20">
+              Contact Form
+            </a>
+          </div>
+
+          <div class="mt-6 pt-6 border-t border-white/20">
+            <div class="flex items-center justify-center gap-2 text-sm text-white/80">
+              <Icon name="tabler:shield-check" class="w-4 h-4" />
+              <span>NAPIT Registered • £5m Cover</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service Hours -->
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong">
+          <h4 class="font-bold text-lg mb-4 flex items-center gap-2 text-brand-text">
+            <Icon name="tabler:clock" class="w-5 h-5 text-brand-accent" />
+            Service Hours
+          </h4>
+          <div class="space-y-3 text-sm">
+            <div class="flex justify-between text-brand-text-muted">
+              <span>Monday - Friday:</span>
+              <span class="font-semibold text-brand-text">9:00 AM - 5:00 PM</span>
+            </div>
+            <div class="flex justify-between text-brand-text-muted">
+              <span>Saturday:</span>
+              <span class="font-semibold text-brand-text">By request</span>
+            </div>
+            <div class="flex justify-between text-brand-text-muted">
+              <span>Sunday:</span>
+              <span class="font-semibold text-brand-text">Emergency only</span>
+            </div>
+            <div class="mt-4 pt-4 border-t border-brand-surface-strong">
+              <div class="flex items-start gap-2">
+                <Icon name="tabler:bolt" class="w-4 h-4 text-brand-danger mt-0.5 flex-shrink-0" />
+                <p class="text-xs text-brand-text-muted">24/7 emergency call-outs available with no call-out charges</p>
+              </div>
+            </div>
           </div>
         </div>
 
         <!-- Useful Resources -->
-        <div class="bg-white/5 rounded-lg p-6 border border-white/10">
-          <h4 class="font-semibold mb-4 flex items-center gap-2">
-            <Icon name="tabler:external-link" class="w-5 h-5 text-brand-yellow" />
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong">
+          <h4 class="font-bold text-lg mb-4 flex items-center gap-2 text-brand-text">
+            <Icon name="tabler:book" class="w-5 h-5 text-brand-accent" />
             Useful Resources
           </h4>
-          <ul class="space-y-3 text-sm">
+          <ul class="space-y-3">
             <li>
-              <a href="https://www.napit.org.uk" target="_blank" rel="noopener" class="text-brand-yellow hover:text-white transition underline">
-                NAPIT - National Association of Professional Inspectors
+              <a href="https://www.napit.org.uk" target="_blank" rel="noopener" class="flex items-start gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition group">
+                <Icon name="tabler:external-link" class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-accent" />
+                <span class="group-hover:underline">NAPIT - National Association of Professional Inspectors</span>
               </a>
             </li>
             <li>
-              <a href="https://www.hse.gov.uk/electricity/" target="_blank" rel="noopener" class="text-brand-yellow hover:text-white transition underline">
-                HSE - Electrical safety at home and work
+              <a href="https://www.hse.gov.uk/electricity/" target="_blank" rel="noopener" class="flex items-start gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition group">
+                <Icon name="tabler:external-link" class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-accent" />
+                <span class="group-hover:underline">HSE - Electrical safety guidance</span>
               </a>
             </li>
             <li>
-              <a href="https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-rented-sector-guidance-for-landlords-tenants-and-local-authorities" target="_blank" rel="noopener" class="text-brand-yellow hover:text-white transition underline">
-                GOV.UK - EICR guidance for landlords
+              <a href="https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-rented-sector-guidance-for-landlords-tenants-and-local-authorities" target="_blank" rel="noopener" class="flex items-start gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition group">
+                <Icon name="tabler:external-link" class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-accent" />
+                <span class="group-hover:underline">GOV.UK - Landlord EICR guidance</span>
               </a>
             </li>
             <li>
-              <a href="https://www.electricalsafetyfirst.org.uk" target="_blank" rel="noopener" class="text-brand-yellow hover:text-white transition underline">
-                Electrical Safety First
+              <a href="https://www.electricalsafetyfirst.org.uk" target="_blank" rel="noopener" class="flex items-start gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition group">
+                <Icon name="tabler:external-link" class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-accent" />
+                <span class="group-hover:underline">Electrical Safety First charity</span>
               </a>
             </li>
           </ul>
         </div>
 
-        <!-- Emergency Checklist -->
-        <div class="bg-red-600/10 rounded-lg p-6 border border-red-600/20">
-          <h4 class="font-semibold mb-4 flex items-center gap-2 text-red-300">
-            <Icon name="tabler:alert-triangle" class="w-5 h-5" />
-            Emergency Checklist
+        <!-- Emergency Quick Guide -->
+        <div class="bg-brand-danger/15 rounded-2xl p-6 border border-brand-danger/30">
+          <h4 class="font-bold text-lg mb-4 flex items-center gap-2 text-brand-danger">
+            <Icon name="tabler:alert-octagon" class="w-5 h-5" />
+            Emergency Guide
           </h4>
-          <ol class="space-y-2 text-sm text-red-200">
-            <li>1. Turn off main power at consumer unit</li>
-            <li>2. Do not touch electrical equipment</li>
-            <li>3. Evacuate if you smell burning</li>
-            <li>4. Call emergency electrician</li>
-            <li>5. Do not attempt repairs yourself</li>
+          <ol class="space-y-2 text-sm text-brand-danger/90">
+            <li class="flex items-start gap-2">
+              <span class="font-bold">1.</span>
+              <span>Turn off main power at consumer unit</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="font-bold">2.</span>
+              <span>Don't touch electrical equipment</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="font-bold">3.</span>
+              <span>Evacuate if you smell burning</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="font-bold">4.</span>
+              <span>Call emergency electrician</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="font-bold">5.</span>
+              <span>Never attempt DIY repairs</span>
+            </li>
           </ol>
-        </div>
-
-        <!-- Service Hours -->
-        <div class="bg-white/5 rounded-lg p-6 border border-white/10">
-          <h4 class="font-semibold mb-4 flex items-center gap-2">
-            <Icon name="tabler:clock" class="w-5 h-5 text-brand-yellow" />
-            Service Hours
-          </h4>
-          <div class="space-y-2 text-sm text-white/80">
-            <div class="flex justify-between">
-              <span>Monday - Friday:</span>
-              <span>9:00 AM - 5:00 PM</span>
-            </div>
-            <div class="flex justify-between">
-              <span>Saturday:</span>
-              <span>By request</span>
-            </div>
-            <div class="flex justify-between">
-              <span>Sunday:</span>
-              <span>Emergency only</span>
-            </div>
-            <div class="mt-3 pt-3 border-t border-white/10">
-              <div class="text-xs text-white/60">
-                Emergency call-outs available out of hours
-              </div>
-            </div>
-          </div>
+          <a href="tel:07464336661" class="mt-4 block w-full btn bg-brand-danger text-white hover:bg-brand-danger-dark text-center text-sm">
+            Call Emergency Line
+          </a>
         </div>
       </div>
     </div>
