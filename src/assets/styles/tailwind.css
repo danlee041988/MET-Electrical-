@@ -8,8 +8,8 @@
 
 @layer components {
   .btn { @apply inline-flex items-center justify-center rounded-md font-medium px-5 py-3 transition-colors; }
-  .btn-primary { @apply btn bg-brand-blue text-white hover:bg-blue-600; }
-  .btn-secondary { @apply btn bg-white text-black hover:bg-gray-200; }
+  .btn-primary { @apply btn bg-brand-primary text-white hover:bg-brand-primary-dark; }
+  .btn-secondary { @apply btn border border-white/20 text-white bg-transparent hover:border-brand-primary hover:text-brand-primary; }
 }
 
 @layer utilities {
@@ -23,4 +23,3 @@
 @keyframes fade-up {
   to { opacity: 1; transform: translateY(0); }
 }
-

@@ -4,30 +4,56 @@ import { Icon } from 'astro-icon/components';
 ---
 <Layout title="FAQ & Resources | Electrical Help & Advice | MET Electrical" description="Frequently asked questions about electrical services, emergency procedures, and electrical safety advice for Somerset homeowners and landlords.">
   <!-- Hero Section -->
-  <section class="bg-gradient-to-br from-brand-primary via-brand-primary-dark to-brand-accent py-20">
-    <div class="max-w-7xl mx-auto px-4 text-center">
-      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-6 text-white border border-white/20">
-        <Icon name="tabler:help-circle" class="w-4 h-4" />
-        Got Questions? We've Got Answers
-      </div>
-      <h1 class="text-4xl md:text-6xl font-black text-white mb-6">Frequently Asked Questions</h1>
-      <p class="text-xl text-white/90 max-w-3xl mx-auto">Everything you need to know about electrical services, safety, and working with MET Electrical in Somerset.</p>
+  <section class="relative bg-gradient-to-br from-brand-primary via-brand-primary to-brand-primary-dark py-16 md:py-24 overflow-hidden">
+    <!-- Subtle pattern overlay -->
+    <div class="absolute inset-0 opacity-5">
+      <div class="absolute inset-0" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+    </div>
+
+    <div class="relative max-w-4xl mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 tracking-tight">
+        Frequently Asked Questions
+      </h1>
+      <p class="text-lg md:text-xl text-white/80 max-w-2xl mx-auto leading-relaxed">
+        Quick answers to common questions about our services, pricing, and electrical work in Somerset.
+      </p>
     </div>
   </section>
 
-  <main class="max-w-7xl mx-auto px-4 py-16">
-    <!-- Search/Filter Section -->
-    <div class="mb-12">
-      <div class="bg-brand-card rounded-2xl border border-brand-surface-strong p-8 text-center">
-        <h2 class="text-2xl font-bold mb-4 text-brand-text">Looking for something specific?</h2>
-        <p class="text-brand-text-muted mb-6">Browse our FAQ categories below or contact us directly for personalized help.</p>
-        <div class="flex flex-wrap justify-center gap-3">
-          <a href="#pricing" class="btn-secondary text-sm">Pricing & Payment</a>
-          <a href="#general" class="btn-secondary text-sm">General Questions</a>
-          <a href="#eicr" class="btn-secondary text-sm">EICR Testing</a>
-          <a href="#consumer-units" class="btn-secondary text-sm">Consumer Units</a>
-          <a href="#ev-charging" class="btn-secondary text-sm">EV Charging</a>
-          <a href="#safety" class="btn-secondary text-sm">Safety & Troubleshooting</a>
+  <main class="max-w-7xl mx-auto px-4 py-12">
+    <!-- Category Navigation -->
+    <div class="mb-10">
+      <div class="bg-brand-surface rounded-xl border border-brand-surface-strong p-6">
+        <h2 class="text-lg font-semibold mb-4 text-brand-text text-center">Jump to a category:</h2>
+        <div class="flex flex-wrap justify-center gap-2">
+          <a href="#pricing" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-white border border-brand-surface-strong hover:border-brand-primary hover:bg-brand-primary/5 transition-all text-sm font-medium text-brand-text">
+            <Icon name="tabler:credit-card" class="w-4 h-4" />
+            Pricing
+          </a>
+          <a href="#warranty" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-white border border-brand-surface-strong hover:border-brand-primary hover:bg-brand-primary/5 transition-all text-sm font-medium text-brand-text">
+            <Icon name="tabler:shield-check" class="w-4 h-4" />
+            Warranty
+          </a>
+          <a href="#general" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-white border border-brand-surface-strong hover:border-brand-primary hover:bg-brand-primary/5 transition-all text-sm font-medium text-brand-text">
+            <Icon name="tabler:help-circle" class="w-4 h-4" />
+            General
+          </a>
+          <a href="#eicr" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-white border border-brand-surface-strong hover:border-brand-primary hover:bg-brand-primary/5 transition-all text-sm font-medium text-brand-text">
+            <Icon name="tabler:clipboard-check" class="w-4 h-4" />
+            EICR
+          </a>
+          <a href="#consumer-units" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-white border border-brand-surface-strong hover:border-brand-primary hover:bg-brand-primary/5 transition-all text-sm font-medium text-brand-text">
+            <Icon name="tabler:device-tv" class="w-4 h-4" />
+            Consumer Units
+          </a>
+          <a href="#ev-charging" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-white border border-brand-surface-strong hover:border-brand-primary hover:bg-brand-primary/5 transition-all text-sm font-medium text-brand-text">
+            <Icon name="tabler:charging-pile" class="w-4 h-4" />
+            EV Charging
+          </a>
+          <a href="#safety" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-white border border-brand-surface-strong hover:border-brand-primary hover:bg-brand-primary/5 transition-all text-sm font-medium text-brand-text">
+            <Icon name="tabler:alert-triangle" class="w-4 h-4" />
+            Safety
+          </a>
         </div>
       </div>
     </div>
@@ -88,6 +114,12 @@ import { Icon } from 'astro-icon/components';
               </div>
             </details>
           </div>
+          <div class="mt-6 text-center">
+            <a href="#" class="inline-flex items-center gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition">
+              <Icon name="tabler:arrow-up" class="w-4 h-4" />
+              Back to top
+            </a>
+          </div>
         </section>
 
         <!-- Warranty & Guarantees -->
@@ -132,6 +164,12 @@ import { Icon } from 'astro-icon/components';
                 <p>We're also covered by £5m public liability insurance for your complete peace of mind.</p>
               </div>
             </details>
+          </div>
+          <div class="mt-6 text-center">
+            <a href="#" class="inline-flex items-center gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition">
+              <Icon name="tabler:arrow-up" class="w-4 h-4" />
+              Back to top
+            </a>
           </div>
         </section>
 
@@ -211,6 +249,12 @@ import { Icon } from 'astro-icon/components';
               </div>
             </details>
           </div>
+          <div class="mt-6 text-center">
+            <a href="#" class="inline-flex items-center gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition">
+              <Icon name="tabler:arrow-up" class="w-4 h-4" />
+              Back to top
+            </a>
+          </div>
         </section>
 
         <!-- EICR Testing -->
@@ -267,6 +311,12 @@ import { Icon } from 'astro-icon/components';
               </div>
             </details>
           </div>
+          <div class="mt-6 text-center">
+            <a href="#" class="inline-flex items-center gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition">
+              <Icon name="tabler:arrow-up" class="w-4 h-4" />
+              Back to top
+            </a>
+          </div>
         </section>
 
         <!-- Consumer Units -->
@@ -318,6 +368,12 @@ import { Icon } from 'astro-icon/components';
                 <p>We'll discuss timing with you beforehand so you can plan accordingly - charge devices, coordinate fridge/freezer access, etc.</p>
               </div>
             </details>
+          </div>
+          <div class="mt-6 text-center">
+            <a href="#" class="inline-flex items-center gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition">
+              <Icon name="tabler:arrow-up" class="w-4 h-4" />
+              Back to top
+            </a>
           </div>
         </section>
 
@@ -374,6 +430,12 @@ import { Icon } from 'astro-icon/components';
                 <p>Even without grants, EV chargers remain cost-effective, especially with smart tariffs that charge your car overnight at cheaper electricity rates.</p>
               </div>
             </details>
+          </div>
+          <div class="mt-6 text-center">
+            <a href="#" class="inline-flex items-center gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition">
+              <Icon name="tabler:arrow-up" class="w-4 h-4" />
+              Back to top
+            </a>
           </div>
         </section>
 
@@ -484,6 +546,12 @@ import { Icon } from 'astro-icon/components';
                 </ul>
               </div>
             </details>
+          </div>
+          <div class="mt-6 text-center">
+            <a href="#" class="inline-flex items-center gap-2 text-sm text-brand-text-muted hover:text-brand-primary transition">
+              <Icon name="tabler:arrow-up" class="w-4 h-4" />
+              Back to top
+            </a>
           </div>
         </section>
       </div>

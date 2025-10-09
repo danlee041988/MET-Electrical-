@@ -4,6 +4,7 @@ export interface Props {
   description?: string;
 }
 const { title = 'MET Electrical', description = 'Local, reliable electricians — installation, testing, EV charging & more.' } = Astro.props;
+const currentYear = new Date().getFullYear();
 import '../assets/styles/tailwind.css';
 import { Icon } from 'astro-icon/components';
 ---
@@ -116,73 +117,76 @@ import { Icon } from 'astro-icon/components';
     }
     </script>
   </head>
-  <body class="min-h-dvh antialiased">
-    <header class="w-full bg-black text-white">
-      <div class="max-w-7xl mx-auto px-4 py-4">
-        <!-- Single Row: Logo, Navigation, and Contact Actions -->
-        <div class="flex items-center justify-between">
-          <a href="/" class="flex items-center gap-3">
-            <img src="/Logo.jpeg" alt="MET Electrical" class="h-16 md:h-20 w-auto" />
+  <body class="min-h-dvh antialiased bg-brand-surface text-brand-text">
+    <header class="sticky top-0 z-40 w-full bg-gradient-to-r from-black via-gray-900 to-black text-white shadow-lg border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex items-center justify-between py-3 md:py-4">
+          <!-- Logo -->
+          <a href="/" class="flex items-center gap-2 flex-shrink-0">
+            <img src="/Logo.jpeg" alt="MET Electrical" class="h-16 md:h-20 lg:h-24 w-auto" />
             <span class="sr-only">MET Electrical</span>
           </a>
-          
-          <!-- Main Navigation -->
-          <nav class="hidden md:flex items-center gap-8">
-            <a href="/" class="text-white/80 hover:text-white hover:text-brand-yellow transition font-medium">Home</a>
-            <a href="/about" class="text-white/80 hover:text-white hover:text-brand-yellow transition font-medium">About</a>
-            <a href="/services" class="text-white/80 hover:text-white hover:text-brand-yellow transition font-medium">Services</a>
-            <a href="/faq" class="text-white/80 hover:text-white hover:text-brand-yellow transition font-medium">FAQ</a>
-            <a href="/contact" class="text-white/80 hover:text-white hover:text-brand-yellow transition font-medium">Contact</a>
+
+          <!-- Desktop Navigation -->
+          <nav class="hidden lg:flex items-center gap-1">
+            <a href="/" class="px-4 py-2 text-sm font-medium text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition-all">Home</a>
+            <a href="/about" class="px-4 py-2 text-sm font-medium text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition-all">About</a>
+            <a href="/services" class="px-4 py-2 text-sm font-medium text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition-all">Services</a>
+            <a href="/faq" class="px-4 py-2 text-sm font-medium text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition-all">FAQ</a>
+            <a href="/contact" class="px-4 py-2 text-sm font-medium text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition-all">Contact</a>
           </nav>
-          
-          <!-- Contact Actions -->
-          <div class="hidden md:flex items-center gap-3">
-            <a href="tel:07464336661" class="btn-secondary text-sm px-4 py-2">
-              <Icon name="tabler:phone" class="w-4 h-4 mr-1" />
-              07464 336661
-            </a>
-            <a href="https://wa.me/447464336661?text=Hi%20MET%20Electrical%2C%20I%27d%20like%20a%20quote" class="btn bg-green-600 text-white hover:bg-green-500 text-sm px-4 py-2">
-              <Icon name="tabler:brand-whatsapp" class="w-4 h-4 mr-1" /> 
-              WhatsApp +44 7464 336661
-            </a>
-          </div>
-          
+
+          <!-- Phone Number (Desktop) -->
+          <a href="tel:07464336661" class="hidden lg:flex items-center gap-2 text-sm font-semibold text-white hover:text-brand-accent transition-colors flex-shrink-0">
+            <Icon name="tabler:phone" class="w-4 h-4" />
+            <span>07464 336661</span>
+          </a>
+
           <!-- Mobile Menu Button -->
-          <div class="md:hidden">
-            <button id="mobile-menu-button" class="p-2 text-white hover:text-brand-yellow transition" aria-label="Toggle menu">
-              <Icon name="tabler:menu" class="w-6 h-6" />
-            </button>
-          </div>
+          <button id="mobile-menu-button" class="lg:hidden p-2 text-white hover:bg-white/10 rounded-lg transition" aria-label="Toggle menu">
+            <Icon name="tabler:menu-2" class="w-6 h-6" />
+          </button>
         </div>
       </div>
 
       <!-- Mobile Menu -->
-      <div id="mobile-menu" class="md:hidden hidden bg-black border-t border-white/10">
-        <nav class="max-w-6xl mx-auto px-4 py-4 space-y-4">
-          <a href="/" class="block text-white/80 hover:text-white transition py-2">Home</a>
-          <a href="/about" class="block text-white/80 hover:text-white transition py-2">About</a>
-          <a href="/services" class="block text-white/80 hover:text-white transition py-2">Services</a>
-          <a href="/faq" class="block text-white/80 hover:text-white transition py-2">FAQ</a>
-          <a href="/contact" class="block text-white/80 hover:text-white transition py-2">Contact</a>
-          <a href="tel:07464336661" class="block btn-secondary text-center mb-2">Call 07464 336661</a>
-          <a href="https://wa.me/447464336661?text=Hi%20MET%20Electrical%2C%20I%27d%20like%20a%20quote" class="block btn bg-green-600 text-white hover:bg-green-500 text-center">
-            <Icon name="tabler:brand-whatsapp" class="w-5 h-5 mr-1" /> WhatsApp +44 7464 336661
-          </a>
+      <div id="mobile-menu" class="lg:hidden hidden bg-black/95 backdrop-blur-sm border-t border-white/10">
+        <nav class="max-w-7xl mx-auto px-4 py-4">
+          <div class="space-y-1">
+            <a href="/" class="block px-4 py-3 text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition font-medium">Home</a>
+            <a href="/about" class="block px-4 py-3 text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition font-medium">About</a>
+            <a href="/services" class="block px-4 py-3 text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition font-medium">Services</a>
+            <a href="/faq" class="block px-4 py-3 text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition font-medium">FAQ</a>
+            <a href="/contact" class="block px-4 py-3 text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition font-medium">Contact</a>
+          </div>
+          <div class="mt-4 pt-4 border-t border-white/10">
+            <a href="tel:07464336661" class="flex items-center justify-center gap-2 px-4 py-3 bg-brand-primary hover:bg-brand-primary-dark rounded-lg transition font-semibold text-white">
+              <Icon name="tabler:phone" class="w-5 h-5" />
+              Call 07464 336661
+            </a>
+          </div>
         </nav>
       </div>
     </header>
 
     <!-- Emergency Banner -->
-    <div class="bg-red-600 text-white text-center py-3 px-4 shadow-md border-b-2 border-red-700">
-      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-4">
-        <div class="flex items-center gap-3">
-          <Icon name="tabler:alert-circle" class="w-5 h-5 flex-shrink-0 text-yellow-300" />
-          <span class="font-bold text-base uppercase tracking-wide">ELECTRICAL EMERGENCY?</span>
+    <div class="relative bg-gradient-to-r from-brand-danger via-brand-danger to-brand-danger-dark text-white text-center py-4 px-4 shadow-lg overflow-hidden">
+      <!-- Animated background pattern -->
+      <div class="absolute inset-0 opacity-10">
+        <div class="absolute inset-0" style="background-image: repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(255,255,255,.3) 35px, rgba(255,255,255,.3) 70px);"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-4">
+        <div class="flex items-center gap-3 animate-pulse">
+          <Icon name="tabler:alert-triangle" class="w-6 h-6 flex-shrink-0 text-white drop-shadow-lg" />
+          <span class="font-black text-lg uppercase tracking-wider drop-shadow-md">Electrical Emergency?</span>
+          <Icon name="tabler:alert-triangle" class="w-6 h-6 flex-shrink-0 text-white drop-shadow-lg" />
         </div>
         <div class="flex flex-col sm:flex-row items-center gap-3">
-          <span class="text-red-100 font-medium">Rapid response across Somerset</span>
-          <a href="tel:07464336661" class="bg-yellow-500 hover:bg-yellow-400 text-black px-5 py-2 rounded font-bold transition-all shadow">
-            CALL NOW: 07464 336661
+          <span class="text-white/95 font-semibold text-base">24/7 rapid response across Somerset</span>
+          <a href="tel:07464336661" class="bg-white text-brand-danger hover:bg-brand-danger hover:text-white hover:ring-2 hover:ring-white px-6 py-2.5 rounded-full font-black transition-all shadow-lg hover:shadow-xl hover:scale-105 text-base">
+            <Icon name="tabler:phone" class="w-4 h-4 inline mr-2" />
+            Call: 07464 336661
           </a>
         </div>
       </div>
@@ -207,5 +211,109 @@ import { Icon } from 'astro-icon/components';
       }
     </script>
     <slot />
+    <footer class="bg-black text-white mt-16">
+      <div class="max-w-7xl mx-auto grid gap-10 px-4 py-16 md:grid-cols-2 lg:grid-cols-4 text-white/80">
+        <div>
+          <a href="/" class="mb-6 flex items-center gap-3">
+            <img src="/Logo.jpeg" alt="MET Electrical logo" class="h-24 w-auto" />
+            <span class="sr-only">MET Electrical</span>
+          </a>
+          <p class="mb-5">
+            Qualified NAPIT electricians delivering electrical safety testing, upgrades, and emergency support for homes and landlords throughout Somerset.
+          </p>
+          <div class="space-y-3 text-sm">
+            <div class="flex items-center gap-2">
+              <Icon name="tabler:map-pin" class="h-4 w-4 text-brand-accent" />
+              Wells • Bath • Frome • Glastonbury • Shepton Mallet
+            </div>
+            <div class="flex items-center gap-2">
+              <Icon name="tabler:clock" class="h-4 w-4 text-brand-accent" />
+              Monday – Friday · 9am – 5pm · 24/7 emergency call-outs
+            </div>
+            <div class="flex items-center gap-2">
+              <Icon name="tabler:mail" class="h-4 w-4 text-brand-accent" />
+              <a href="mailto:metelectricalservices@outlook.com" class="hover:text-brand-accent transition-colors">metelectricalservices@outlook.com</a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="mb-5 text-lg font-semibold uppercase tracking-wide text-white">Quick links</h3>
+          <ul class="space-y-3 text-sm">
+            <li><a href="/" class="transition hover:text-brand-accent">Home</a></li>
+            <li><a href="/about" class="transition hover:text-brand-accent">About</a></li>
+            <li><a href="/services" class="transition hover:text-brand-accent">Services</a></li>
+            <li><a href="/faq" class="transition hover:text-brand-accent">FAQ</a></li>
+            <li><a href="/contact" class="transition hover:text-brand-accent">Contact</a></li>
+            <li><a href="/services/eicr" class="transition hover:text-brand-accent">EICR Testing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="mb-5 text-lg font-semibold uppercase tracking-wide text-white">Core services</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2">
+              <Icon name="tabler:alert-triangle" class="mt-0.5 h-4 w-4 text-brand-accent" />
+              <span>24/7 emergency fault finding &amp; repairs</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <Icon name="tabler:clipboard-check" class="mt-0.5 h-4 w-4 text-brand-accent" />
+              <span>Landlord safety inspections &amp; EICR certificates</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <Icon name="tabler:switch-horizontal" class="mt-0.5 h-4 w-4 text-brand-accent" />
+              <span>Consumer unit upgrades &amp; rewires</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <Icon name="tabler:plug" class="mt-0.5 h-4 w-4 text-brand-accent" />
+              <span>EV charger supply &amp; installation</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <Icon name="tabler:bulb" class="mt-0.5 h-4 w-4 text-brand-accent" />
+              <span>Lighting design, testing, and upgrades</span>
+            </li>
+          </ul>
+          <p class="mt-4 text-sm text-white/60 italic">...and much more. <a href="/services" class="text-brand-accent hover:text-brand-accent-light transition-colors">View all services →</a></p>
+        </div>
+        <div>
+          <h3 class="mb-5 text-lg font-semibold uppercase tracking-wide text-white">Accreditations</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2">
+              <Icon name="tabler:certificate" class="mt-0.5 h-4 w-4 text-brand-success" />
+              <span>NAPIT Registered Electrical Contractor</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <Icon name="tabler:badge" class="mt-0.5 h-4 w-4 text-brand-success" />
+              <span>18th Edition IET Wiring Regulations</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <Icon name="tabler:shield-check" class="mt-0.5 h-4 w-4 text-brand-success" />
+              <span>£5m public liability insurance</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <Icon name="tabler:user-check" class="mt-0.5 h-4 w-4 text-brand-success" />
+              <span>DBS checked (available on request)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col gap-3 px-4 py-6 text-xs text-white/70 sm:flex-row sm:items-center sm:justify-between">
+          <p>© {currentYear} MET Electrical Services. All rights reserved.</p>
+          <div class="flex flex-wrap items-center gap-4">
+            <span class="flex items-center gap-2">
+              <Icon name="tabler:phone" class="h-3.5 w-3.5 text-brand-accent" />
+              07464 336661
+            </span>
+            <span class="flex items-center gap-2">
+              <Icon name="tabler:mail" class="h-3.5 w-3.5 text-brand-accent" />
+              metelectricalservices@outlook.com
+            </span>
+            <a href="https://wa.me/447464336661?text=Hi%20MET%20Electrical%2C%20I%27d%20like%20a%20quote" class="flex items-center gap-2 transition hover:text-brand-accent">
+              <Icon name="tabler:brand-whatsapp" class="h-3.5 w-3.5 text-green-500" />
+              WhatsApp us
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

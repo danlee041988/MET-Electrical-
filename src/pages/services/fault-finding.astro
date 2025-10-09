@@ -6,22 +6,22 @@ import { Icon } from 'astro-icon/components';
   <main class="max-w-6xl mx-auto px-4 py-16">
     <!-- Hero Section -->
     <div class="text-center mb-12">
-      <div class="inline-flex items-center gap-2 text-brand-yellow text-sm font-medium mb-4">
+      <div class="inline-flex items-center gap-2 text-brand-primary text-sm font-medium mb-4">
         <Icon name="tabler:search" class="w-5 h-5" />
         EMERGENCY ELECTRICAL SERVICE
       </div>
       <h1 class="text-3xl md:text-5xl font-bold mb-4">Fault Finding & Repairs</h1>
-      <p class="text-lg text-white/70 max-w-3xl mx-auto">Fast electrical fault diagnosis and repair service across Somerset. Same-day emergency call-outs for power outages, tripping circuits, and electrical problems.</p>
+      <p class="text-lg text-brand-text-muted max-w-3xl mx-auto">Fast electrical fault diagnosis and repair service across Somerset. Same-day emergency call-outs for power outages, tripping circuits, and electrical problems.</p>
     </div>
 
     <!-- Emergency Alert -->
-    <div class="bg-red-600/20 border border-red-600/40 rounded-lg p-6 mb-12 text-center">
+    <div class="bg-brand-danger/20 border border-brand-danger/40 rounded-lg p-6 mb-12 text-center">
       <div class="flex items-center justify-center gap-3 mb-3">
-        <Icon name="tabler:alert-circle" class="w-8 h-8 text-red-400" />
-        <h2 class="text-xl font-bold text-red-300">Electrical Emergency?</h2>
+        <Icon name="tabler:alert-circle" class="w-8 h-8 text-brand-danger" />
+        <h2 class="text-xl font-bold text-brand-danger">Electrical Emergency?</h2>
       </div>
-      <p class="text-red-200 mb-4">If you smell burning, see sparks, or have a complete power loss, call us immediately.</p>
-      <a href="tel:07464336661" class="btn bg-red-600 text-white hover:bg-red-500 text-lg px-8 py-3">
+      <p class="text-brand-danger/80 mb-4">If you smell burning, see sparks, or have a complete power loss, call us immediately.</p>
+      <a href="tel:07464336661" class="btn bg-brand-danger text-white hover:bg-brand-danger-dark text-lg px-8 py-3">
         <Icon name="tabler:phone" class="w-5 h-5 mr-2" />
         Emergency Call: 07464 336661
       </a>
@@ -29,20 +29,20 @@ import { Icon } from 'astro-icon/components';
 
     <!-- Services -->
     <div class="grid md:grid-cols-3 gap-6 mb-16">
-      <div class="text-center p-6 bg-white/5 rounded-lg border border-white/10">
-        <Icon name="tabler:clock" class="w-12 h-12 text-brand-yellow mx-auto mb-3" />
+      <div class="text-center p-6 bg-brand-card rounded-lg border border-brand-surface-strong">
+        <Icon name="tabler:clock" class="w-12 h-12 text-brand-primary mx-auto mb-3" />
         <h3 class="font-semibold mb-2">Same-Day Service</h3>
-        <p class="text-white/70 text-sm">Emergency call-outs and rapid fault diagnosis</p>
+        <p class="text-brand-text-muted text-sm">Emergency call-outs and rapid fault diagnosis</p>
       </div>
-      <div class="text-center p-6 bg-white/5 rounded-lg border border-white/10">
-        <Icon name="tabler:tools" class="w-12 h-12 text-brand-yellow mx-auto mb-3" />
+      <div class="text-center p-6 bg-brand-card rounded-lg border border-brand-surface-strong">
+        <Icon name="tabler:tools" class="w-12 h-12 text-brand-primary mx-auto mb-3" />
         <h3 class="font-semibold mb-2">Professional Diagnosis</h3>
-        <p class="text-white/70 text-sm">Advanced test equipment and years of experience</p>
+        <p class="text-brand-text-muted text-sm">Advanced test equipment and years of experience</p>
       </div>
-      <div class="text-center p-6 bg-white/5 rounded-lg border border-white/10">
-        <Icon name="tabler:shield-check" class="w-12 h-12 text-brand-yellow mx-auto mb-3" />
+      <div class="text-center p-6 bg-brand-card rounded-lg border border-brand-surface-strong">
+        <Icon name="tabler:shield-check" class="w-12 h-12 text-brand-primary mx-auto mb-3" />
         <h3 class="font-semibold mb-2">Safe Repairs</h3>
-        <p class="text-white/70 text-sm">All repairs to current safety standards</p>
+        <p class="text-brand-text-muted text-sm">All repairs to current safety standards</p>
       </div>
     </div>
 
@@ -52,39 +52,39 @@ import { Icon } from 'astro-icon/components';
         <section>
           <h2 class="text-2xl font-bold mb-4">Common Electrical Faults We Fix</h2>
           <div class="grid gap-4">
-            <div class="flex items-start gap-3 p-4 bg-white/5 rounded-lg border border-white/10">
-              <Icon name="tabler:bolt-off" class="w-6 h-6 text-red-400 mt-1 flex-shrink-0" />
+            <div class="flex items-start gap-3 p-4 bg-brand-card rounded-lg border border-brand-surface-strong">
+              <Icon name="tabler:bolt-off" class="w-6 h-6 text-brand-danger mt-1 flex-shrink-0" />
               <div>
                 <h3 class="font-semibold mb-1">Tripping RCD/MCB</h3>
-                <p class="text-white/70 text-sm">Circuit breakers that keep tripping, often caused by faulty appliances or damaged wiring.</p>
+                <p class="text-brand-text-muted text-sm">Circuit breakers that keep tripping, often caused by faulty appliances or damaged wiring.</p>
               </div>
             </div>
-            <div class="flex items-start gap-3 p-4 bg-white/5 rounded-lg border border-white/10">
-              <Icon name="tabler:plug" class="w-6 h-6 text-red-400 mt-1 flex-shrink-0" />
+            <div class="flex items-start gap-3 p-4 bg-brand-card rounded-lg border border-brand-surface-strong">
+              <Icon name="tabler:plug" class="w-6 h-6 text-brand-danger mt-1 flex-shrink-0" />
               <div>
                 <h3 class="font-semibold mb-1">Power Outages</h3>
-                <p class="text-white/70 text-sm">Partial or complete power loss, dead sockets, and circuits not working.</p>
+                <p class="text-brand-text-muted text-sm">Partial or complete power loss, dead sockets, and circuits not working.</p>
               </div>
             </div>
-            <div class="flex items-start gap-3 p-4 bg-white/5 rounded-lg border border-white/10">
-              <Icon name="tabler:bulb" class="w-6 h-6 text-red-400 mt-1 flex-shrink-0" />
+            <div class="flex items-start gap-3 p-4 bg-brand-card rounded-lg border border-brand-surface-strong">
+              <Icon name="tabler:bulb" class="w-6 h-6 text-brand-danger mt-1 flex-shrink-0" />
               <div>
                 <h3 class="font-semibold mb-1">Lighting Problems</h3>
-                <p class="text-white/70 text-sm">Lights not working, flickering lights, or switches not functioning properly.</p>
+                <p class="text-brand-text-muted text-sm">Lights not working, flickering lights, or switches not functioning properly.</p>
               </div>
             </div>
-            <div class="flex items-start gap-3 p-4 bg-white/5 rounded-lg border border-white/10">
-              <Icon name="tabler:plug" class="w-6 h-6 text-red-400 mt-1 flex-shrink-0" />
+            <div class="flex items-start gap-3 p-4 bg-brand-card rounded-lg border border-brand-surface-strong">
+              <Icon name="tabler:plug" class="w-6 h-6 text-brand-danger mt-1 flex-shrink-0" />
               <div>
                 <h3 class="font-semibold mb-1">Socket Issues</h3>
-                <p class="text-white/70 text-sm">Dead sockets, loose connections, or sockets that spark when used.</p>
+                <p class="text-brand-text-muted text-sm">Dead sockets, loose connections, or sockets that spark when used.</p>
               </div>
             </div>
-            <div class="flex items-start gap-3 p-4 bg-white/5 rounded-lg border border-white/10">
-              <Icon name="tabler:flame" class="w-6 h-6 text-red-400 mt-1 flex-shrink-0" />
+            <div class="flex items-start gap-3 p-4 bg-brand-card rounded-lg border border-brand-surface-strong">
+              <Icon name="tabler:flame" class="w-6 h-6 text-brand-danger mt-1 flex-shrink-0" />
               <div>
                 <h3 class="font-semibold mb-1">Burning Smells</h3>
-                <p class="text-white/70 text-sm">Electrical burning smells from sockets, switches, or consumer units.</p>
+                <p class="text-brand-text-muted text-sm">Electrical burning smells from sockets, switches, or consumer units.</p>
               </div>
             </div>
           </div>
@@ -94,38 +94,38 @@ import { Icon } from 'astro-icon/components';
           <h2 class="text-2xl font-bold mb-4">Our Fault Finding Process</h2>
           <div class="space-y-4">
             <div class="flex items-start gap-3">
-              <span class="bg-brand-blue text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold flex-shrink-0 mt-0.5">1</span>
+              <span class="bg-brand-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold flex-shrink-0 mt-0.5">1</span>
               <div>
                 <h4 class="font-medium">Safety First</h4>
-                <p class="text-white/70 text-sm">Immediate safety assessment and isolation of dangerous circuits if needed.</p>
+                <p class="text-brand-text-muted text-sm">Immediate safety assessment and isolation of dangerous circuits if needed.</p>
               </div>
             </div>
             <div class="flex items-start gap-3">
-              <span class="bg-brand-blue text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold flex-shrink-0 mt-0.5">2</span>
+              <span class="bg-brand-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold flex-shrink-0 mt-0.5">2</span>
               <div>
                 <h4 class="font-medium">Initial Investigation</h4>
-                <p class="text-white/70 text-sm">Visual inspection and discussion about when the problem started and any recent changes.</p>
+                <p class="text-brand-text-muted text-sm">Visual inspection and discussion about when the problem started and any recent changes.</p>
               </div>
             </div>
             <div class="flex items-start gap-3">
-              <span class="bg-brand-blue text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold flex-shrink-0 mt-0.5">3</span>
+              <span class="bg-brand-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold flex-shrink-0 mt-0.5">3</span>
               <div>
                 <h4 class="font-medium">Advanced Testing</h4>
-                <p class="text-white/70 text-sm">Using professional test equipment to pinpoint the exact location and cause of the fault.</p>
+                <p class="text-brand-text-muted text-sm">Using professional test equipment to pinpoint the exact location and cause of the fault.</p>
               </div>
             </div>
             <div class="flex items-start gap-3">
-              <span class="bg-brand-blue text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold flex-shrink-0 mt-0.5">4</span>
+              <span class="bg-brand-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold flex-shrink-0 mt-0.5">4</span>
               <div>
                 <h4 class="font-medium">Clear Explanation</h4>
-                <p class="text-white/70 text-sm">We explain what we've found and provide options for repair with transparent pricing.</p>
+                <p class="text-brand-text-muted text-sm">We explain what we've found and provide options for repair with transparent pricing.</p>
               </div>
             </div>
             <div class="flex items-start gap-3">
-              <span class="bg-brand-blue text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold flex-shrink-0 mt-0.5">5</span>
+              <span class="bg-brand-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold flex-shrink-0 mt-0.5">5</span>
               <div>
                 <h4 class="font-medium">Professional Repair</h4>
-                <p class="text-white/70 text-sm">Safe, permanent repairs using quality materials and proper certification.</p>
+                <p class="text-brand-text-muted text-sm">Safe, permanent repairs using quality materials and proper certification.</p>
               </div>
             </div>
           </div>
@@ -133,30 +133,65 @@ import { Icon } from 'astro-icon/components';
 
         <section>
           <h2 class="text-2xl font-bold mb-4">When to Call an Emergency Electrician</h2>
-          <div class="bg-yellow-600/20 border border-yellow-600/40 rounded-lg p-6">
-            <h3 class="font-semibold mb-3 text-yellow-300">Call immediately if you experience:</h3>
-            <ul class="space-y-2 text-sm text-yellow-200">
+          <div class="bg-brand-danger/20 border border-brand-danger/40 rounded-lg p-6">
+            <h3 class="font-semibold mb-3 text-brand-danger">Call immediately if you experience:</h3>
+            <ul class="space-y-2 text-sm text-brand-danger/80">
               <li class="flex items-start gap-2">
-                <Icon name="tabler:alert-triangle" class="w-4 h-4 mt-0.5 flex-shrink-0" />
+                <Icon name="tabler:alert-triangle" class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-danger" />
                 Burning smells from electrical equipment
               </li>
               <li class="flex items-start gap-2">
-                <Icon name="tabler:alert-triangle" class="w-4 h-4 mt-0.5 flex-shrink-0" />
+                <Icon name="tabler:alert-triangle" class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-danger" />
                 Sparks or arcing from sockets or switches
               </li>
               <li class="flex items-start gap-2">
-                <Icon name="tabler:alert-triangle" class="w-4 h-4 mt-0.5 flex-shrink-0" />
+                <Icon name="tabler:alert-triangle" class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-danger" />
                 Electric shocks from appliances or switches
               </li>
               <li class="flex items-start gap-2">
-                <Icon name="tabler:alert-triangle" class="w-4 h-4 mt-0.5 flex-shrink-0" />
+                <Icon name="tabler:alert-triangle" class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-danger" />
                 Complete power loss with no obvious cause
               </li>
               <li class="flex items-start gap-2">
-                <Icon name="tabler:alert-triangle" class="w-4 h-4 mt-0.5 flex-shrink-0" />
+                <Icon name="tabler:alert-triangle" class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-danger" />
                 Warm or hot electrical fittings
               </li>
             </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="text-2xl font-bold mb-4">Recent Call-Outs</h2>
+          <div class="grid md:grid-cols-2 gap-4">
+            {[
+              {
+                src: '/gallery/project-04.jpeg',
+                alt: 'Living room lighting restored after fault finding.',
+                caption: 'Fault traced to damaged dimmer module – rewired and tested.',
+              },
+              {
+                src: '/gallery/project-06.jpeg',
+                alt: 'Kitchen downlights glowing evenly after repair.',
+                caption: 'Isolated faulty transformer and replaced with LED driver.',
+              },
+              {
+                src: '/gallery/project-08.jpeg',
+                alt: 'Electrical tester showing insulation resistance reading.',
+                caption: 'Documented test results supplied with every repair.',
+              },
+              {
+                src: '/gallery/project-15.jpeg',
+                alt: 'Commercial lighting reinstated in hospitality venue.',
+                caption: 'Emergency response for venue power outage before opening.',
+              },
+            ].map((item) => (
+              <figure class="overflow-hidden rounded-xl border border-brand-surface-strong bg-brand-card shadow">
+                <img src={item.src} alt={item.alt} loading="lazy" class="h-48 w-full object-cover" width="640" height="420" />
+                <figcaption class="px-4 py-3 text-xs uppercase tracking-wide text-brand-text-muted">
+                  {item.caption}
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </section>
       </div>
@@ -164,85 +199,75 @@ import { Icon } from 'astro-icon/components';
       <!-- Sidebar -->
       <div class="lg:sticky lg:top-8 space-y-6">
         <!-- Emergency Contact -->
-        <div class="bg-red-600/10 rounded-lg p-6 border border-red-600/20">
-          <h3 class="text-xl font-bold mb-4 text-red-300">Emergency Service</h3>
-          <p class="text-red-200 mb-4 text-sm">Same-day emergency call-outs across Somerset.</p>
+        <div class="bg-brand-danger/15 rounded-lg p-6 border border-brand-danger/30">
+          <h3 class="text-xl font-bold mb-4 text-brand-danger">Emergency Service</h3>
+          <p class="text-brand-danger/80 mb-4 text-sm">Same-day emergency call-outs across Somerset.</p>
           <div class="space-y-3">
-            <a href="tel:07464336661" class="block w-full btn bg-red-600 text-white hover:bg-red-500 text-center">
+            <a href="tel:07464336661" class="block w-full btn bg-brand-danger text-white hover:bg-brand-danger-dark text-center">
               <Icon name="tabler:phone" class="w-4 h-4 mr-1" />
               Emergency: 07464 336661
             </a>
-            <a href="https://wa.me/447464336661?text=Hi%2C%20I%20have%20an%20electrical%20emergency" class="block w-full btn bg-green-600 text-white hover:bg-green-500 text-center">
-              <Icon name="tabler:brand-whatsapp" class="w-4 h-4 mr-1" /> WhatsApp +44 7464 336661
+            <a href="https://wa.me/447464336661?text=Hi%2C%20I%20have%20an%20electrical%20emergency" class="block w-full btn gap-2 bg-green-600 text-white hover:bg-green-500 text-center">
+              <Icon name="tabler:brand-whatsapp" class="w-4 h-4" /> WhatsApp us
             </a>
-          </div>
-        </div>
-
-        <!-- Non-Emergency -->
-        <div class="bg-brand-blue/10 rounded-lg p-6 border border-brand-blue/20">
-          <h3 class="text-xl font-bold mb-4">Non-Emergency Repairs</h3>
-          <p class="text-white/70 mb-4 text-sm">For non-urgent electrical issues and planned repairs.</p>
-          <div class="space-y-3">
-            <a href="/contact" class="block w-full btn-secondary text-center">Request Quote</a>
-            <a href="mailto:metelectricalservices@outlook.com" class="block w-full btn-primary text-center">Email Us</a>
           </div>
         </div>
 
         <!-- Response Times -->
-        <div class="bg-white/5 rounded-lg p-6 border border-white/10">
+        <div class="bg-brand-card rounded-lg p-6 border border-brand-surface-strong">
           <h4 class="font-semibold mb-4 flex items-center gap-2">
-            <Icon name="tabler:clock" class="w-5 h-5 text-brand-yellow" />
+            <Icon name="tabler:clock" class="w-5 h-5 text-brand-primary" />
             Response Times
           </h4>
           <div class="space-y-3 text-sm">
             <div class="flex justify-between">
-              <span class="text-white/70">Emergency calls:</span>
-              <span class="text-brand-yellow font-medium">Within 2 hours</span>
+              <span class="text-brand-text-muted">Emergency calls:</span>
+              <span class="text-brand-primary font-medium">Within 2 hours</span>
             </div>
             <div class="flex justify-between">
-              <span class="text-white/70">Same-day service:</span>
-              <span class="text-brand-yellow font-medium">Usually 4-6 hours</span>
+              <span class="text-brand-text-muted">Same-day service:</span>
+              <span class="text-brand-primary font-medium">Usually 4-6 hours</span>
             </div>
             <div class="flex justify-between">
-              <span class="text-white/70">Planned repairs:</span>
-              <span class="text-brand-yellow font-medium">Next day</span>
+              <span class="text-brand-text-muted">Planned repairs:</span>
+              <span class="text-brand-primary font-medium">Next day</span>
             </div>
           </div>
-          <p class="text-xs text-white/50 mt-3">*Response times vary by location and current demand</p>
+          <p class="text-xs text-brand-text-muted mt-3">*Response times vary by location and current demand</p>
         </div>
 
         <!-- Common Repair Costs -->
-        <div class="bg-white/5 rounded-lg p-6 border border-white/10">
+        <div class="bg-brand-card rounded-lg p-6 border border-brand-surface-strong">
           <h4 class="font-semibold mb-4 flex items-center gap-2">
-            <Icon name="tabler:calculator" class="w-5 h-5 text-brand-yellow" />
+            <Icon name="tabler:calculator" class="w-5 h-5 text-brand-primary" />
             Typical Repair Costs
           </h4>
           <div class="space-y-2 text-sm">
             <div class="flex justify-between">
-              <span class="text-white/70">Call-out charge:</span>
-              <span class="text-brand-yellow">£75</span>
+              <span class="text-brand-text-muted">Call-out charge:</span>
+              <span class="text-brand-primary">£75</span>
             </div>
             <div class="flex justify-between">
-              <span class="text-white/70">Socket replacement:</span>
-              <span class="text-brand-yellow">£45-85</span>
+              <span class="text-brand-text-muted">Socket replacement:</span>
+              <span class="text-brand-primary">£45-85</span>
             </div>
             <div class="flex justify-between">
-              <span class="text-white/70">Switch replacement:</span>
-              <span class="text-brand-yellow">£35-65</span>
+              <span class="text-brand-text-muted">Switch replacement:</span>
+              <span class="text-brand-primary">£35-65</span>
             </div>
             <div class="flex justify-between">
-              <span class="text-white/70">Circuit repair:</span>
-              <span class="text-brand-yellow">£120-300+</span>
+              <span class="text-brand-text-muted">Circuit repair:</span>
+              <span class="text-brand-primary">£120-300+</span>
             </div>
           </div>
-          <p class="text-xs text-white/50 mt-3">*Prices exclude VAT and depend on specific fault</p>
+          <p class="text-xs text-brand-text-muted mt-3">*Prices exclude VAT and depend on specific fault</p>
         </div>
       </div>
     </div>
 
     <!-- Back to Services -->
     <div class="mt-12 text-center">
-      <a href="/services" class="inline-flex items-center gap-2 text-brand-yellow hover:text-white transition">
+      <a href="/services" class="inline-flex items-center gap-2 text-brand-primary hover:text-brand-primary-dark transition">
         <Icon name="tabler:arrow-left" class="w-4 h-4" />
         Back to All Services
       </a>

@@ -1,26 +1,270 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { Icon } from 'astro-icon/components';
 ---
-<Layout title="About | MET Electrical" description="About Martin, owner of MET Electrical — qualified, insured electrician based in Wells, Somerset.">
-  <main class="max-w-6xl mx-auto px-4 py-16">
-    <h1 class="text-3xl md:text-4xl font-bold">About MET Electrical</h1>
-    <p class="mt-2 text-white/70">Wells · Serving Taunton, Yeovil, Bridgwater, Frome, Shepton Mallet, Glastonbury & nearby</p>
-
-    <div class="grid md:grid-cols-2 gap-8 mt-8 items-start">
-      <div class="space-y-4">
-        <h2 class="text-2xl font-semibold">Meet Martin</h2>
-        <p class="text-white/80">Martin founded MET Electrical to bring reliable, tidy and transparent electrical work to homes and small businesses across Somerset. He’s 18th Edition qualified, NAPIT registered, and fully insured with £5m public liability cover.</p>
-        <p class="text-white/80">Over the years, he’s delivered everything from landlord EICR testing and consumer unit upgrades to full rewires, fault finding, lighting design, and EV charging. Customers value his punctuality, clear communication and respect for their homes.</p>
-        <ul class="list-disc pl-6 text-white/80">
-          <li>18th Edition (City & Guilds)</li>
-          <li>NAPIT registered</li>
-          <li>Public liability insurance (£5m)</li>
-          <li>DBS on request</li>
-        </ul>
+<Layout title="About MET Electrical | Meet Martin | Wells Somerset" description="Meet Martin, founder of MET Electrical. 18th Edition qualified, NAPIT registered electrician serving Somerset with reliable, professional electrical services.">
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-brand-primary via-brand-primary-dark to-brand-accent py-20">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-6 text-white border border-white/20">
+        <Icon name="tabler:user-check" class="w-4 h-4" />
+        About MET Electrical
       </div>
-      <div class="rounded-lg overflow-hidden border border-white/10 bg-white/5 aspect-video">
-        <img src="/Elec1.webp" alt="Professional electrician at work" class="w-full h-full object-cover" />
+      <h1 class="text-4xl md:text-6xl font-black text-white mb-4">Meet Martin</h1>
+      <p class="text-xl text-white/90 max-w-2xl mx-auto">Your local electrician in Wells, serving Somerset with professional, reliable electrical services</p>
+    </div>
+  </section>
+
+  <main class="max-w-7xl mx-auto px-4 py-16">
+    <!-- Main Story Section -->
+    <div class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+      <!-- Content -->
+      <div class="space-y-6">
+        <div class="inline-flex items-center gap-2 bg-brand-primary/10 px-4 py-2 rounded-full text-sm font-semibold text-brand-primary">
+          <Icon name="tabler:map-pin" class="w-4 h-4" />
+          Based in Wells, Somerset
+        </div>
+
+        <h2 class="text-3xl md:text-4xl font-bold text-brand-text leading-tight">Reliable, Professional Electrical Services Since Day One</h2>
+
+        <div class="space-y-4 text-brand-text-muted text-lg leading-relaxed">
+          <p>Martin founded MET Electrical to bring reliable, tidy, and transparent electrical work to homes and small businesses across Somerset. With years of experience and a commitment to quality, he's built a reputation for getting the job done right the first time.</p>
+
+          <p>Before establishing MET Electrical, Martin gained extensive experience working with major contractors including <strong class="text-brand-text">Bath and West</strong> and <strong class="text-brand-text">Clarks</strong>, where he honed his skills on large-scale commercial and industrial projects. This background gives him unique insight into both residential and commercial electrical systems.</p>
+
+          <p>Over the years, Martin has delivered everything from landlord EICR testing and consumer unit upgrades to full rewires, fault finding, lighting design, and EV charging installations. Customers consistently value his punctuality, clear communication, and respect for their homes.</p>
+
+          <p class="text-brand-primary font-semibold">"I take pride in leaving every job site cleaner than I found it, and making sure customers understand exactly what work has been done and why."</p>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="grid grid-cols-2 gap-4 pt-6">
+          <div class="bg-brand-card rounded-xl p-4 border border-brand-surface-strong">
+            <div class="text-3xl font-bold text-brand-primary mb-1">500+</div>
+            <div class="text-sm text-brand-text-muted">Happy Customers</div>
+          </div>
+          <div class="bg-brand-card rounded-xl p-4 border border-brand-surface-strong">
+            <div class="text-3xl font-bold text-brand-primary mb-1">4.9★</div>
+            <div class="text-sm text-brand-text-muted">Average Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Image Grid -->
+      <div class="relative">
+        <div class="grid gap-4">
+          <div class="rounded-2xl overflow-hidden border-2 border-brand-primary/20 shadow-xl">
+            <img src="/gallery/project-09.jpeg" alt="MET Electrical service van outside a client site" class="h-64 w-full object-cover" loading="lazy" />
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="rounded-xl overflow-hidden border border-brand-surface-strong shadow-lg">
+              <img src="/gallery/project-11.jpeg" alt="Custom wardrobe LED lighting installed by MET Electrical" class="h-48 w-full object-cover" loading="lazy" />
+            </div>
+            <div class="rounded-xl overflow-hidden border border-brand-surface-strong shadow-lg">
+              <img src="/gallery/project-19.jpeg" alt="Easee EV charger installation by MET Electrical" class="h-48 w-full object-cover" loading="lazy" />
+            </div>
+          </div>
+        </div>
+        <!-- Decorative element -->
+        <div class="absolute -top-8 -right-8 w-32 h-32 bg-brand-accent/20 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute -bottom-8 -left-8 w-32 h-32 bg-brand-primary/20 rounded-full blur-3xl -z-10"></div>
       </div>
     </div>
+
+    <!-- Qualifications & Certifications -->
+    <section class="mb-20">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-brand-text mb-4">Qualifications & Certifications</h2>
+        <p class="text-xl text-brand-text-muted max-w-2xl mx-auto">Fully qualified and insured to deliver safe, compliant electrical work</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- 18th Edition -->
+        <div class="bg-gradient-to-br from-brand-card to-brand-surface rounded-2xl p-6 border border-brand-surface-strong shadow-md hover:shadow-xl transition-all">
+          <div class="bg-brand-primary/10 w-14 h-14 rounded-full flex items-center justify-center mb-4">
+            <Icon name="tabler:certificate" class="w-7 h-7 text-brand-primary" />
+          </div>
+          <h3 class="text-lg font-bold text-brand-text mb-2">18th Edition</h3>
+          <p class="text-sm text-brand-text-muted">City & Guilds qualified to the latest IET Wiring Regulations</p>
+        </div>
+
+        <!-- NAPIT -->
+        <div class="bg-gradient-to-br from-brand-card to-brand-surface rounded-2xl p-6 border border-brand-surface-strong shadow-md hover:shadow-xl transition-all">
+          <div class="bg-brand-success/10 w-14 h-14 rounded-full flex items-center justify-center mb-4">
+            <Icon name="tabler:shield-check" class="w-7 h-7 text-brand-success" />
+          </div>
+          <h3 class="text-lg font-bold text-brand-text mb-2">NAPIT Registered</h3>
+          <p class="text-sm text-brand-text-muted">Independently assessed competent person scheme member</p>
+        </div>
+
+        <!-- Insurance -->
+        <div class="bg-gradient-to-br from-brand-card to-brand-surface rounded-2xl p-6 border border-brand-surface-strong shadow-md hover:shadow-xl transition-all">
+          <div class="bg-brand-accent/10 w-14 h-14 rounded-full flex items-center justify-center mb-4">
+            <Icon name="tabler:shield" class="w-7 h-7 text-brand-accent" />
+          </div>
+          <h3 class="text-lg font-bold text-brand-text mb-2">£5m Insurance</h3>
+          <p class="text-sm text-brand-text-muted">Full public liability insurance for complete peace of mind</p>
+        </div>
+
+        <!-- DBS -->
+        <div class="bg-gradient-to-br from-brand-card to-brand-surface rounded-2xl p-6 border border-brand-surface-strong shadow-md hover:shadow-xl transition-all">
+          <div class="bg-brand-warning/10 w-14 h-14 rounded-full flex items-center justify-center mb-4">
+            <Icon name="tabler:user-check" class="w-7 h-7 text-brand-warning" />
+          </div>
+          <h3 class="text-lg font-bold text-brand-text mb-2">DBS Checked</h3>
+          <p class="text-sm text-brand-text-muted">Enhanced DBS available on request for your security</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="mb-20">
+      <div class="bg-gradient-to-br from-brand-surface to-brand-card rounded-3xl border border-brand-surface-strong p-8 md:p-12">
+        <div class="max-w-4xl mx-auto">
+          <div class="text-center mb-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-brand-text mb-4">Industry Experience</h2>
+            <p class="text-xl text-brand-text-muted">Background working with major contractors across Somerset</p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-8">
+            <!-- Bath and West -->
+            <div class="flex items-start gap-4">
+              <div class="bg-brand-primary/10 p-3 rounded-lg flex-shrink-0">
+                <Icon name="tabler:building" class="w-6 h-6 text-brand-primary" />
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-brand-text mb-2">Bath and West</h3>
+                <p class="text-brand-text-muted">Gained extensive commercial electrical experience working on large-scale projects, learning the importance of precision and reliability in high-stakes environments.</p>
+              </div>
+            </div>
+
+            <!-- Clarks -->
+            <div class="flex items-start gap-4">
+              <div class="bg-brand-accent/10 p-3 rounded-lg flex-shrink-0">
+                <Icon name="tabler:briefcase" class="w-6 h-6 text-brand-accent" />
+              </div>
+              <div>
+                <h3 class="text-xl font-bold text-brand-text mb-2">Clarks</h3>
+                <p class="text-brand-text-muted">Developed expertise in industrial electrical systems and maintenance, bringing valuable commercial knowledge to residential projects.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 p-6 bg-brand-primary/5 rounded-xl border border-brand-primary/20">
+            <p class="text-brand-text text-center italic">"Working with major contractors taught me the value of doing things right the first time. I bring that same commitment to quality to every residential job, no matter how big or small."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose MET -->
+    <section class="mb-20">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-brand-text mb-4">Why Choose MET Electrical?</h2>
+        <p class="text-xl text-brand-text-muted max-w-3xl mx-auto">The values that guide every job we undertake</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong">
+          <Icon name="tabler:clock" class="w-10 h-10 text-brand-primary mb-4" />
+          <h3 class="text-xl font-bold text-brand-text mb-3">Punctual & Reliable</h3>
+          <p class="text-brand-text-muted">We respect your time. Arrive when promised, complete jobs on schedule, and keep you informed every step of the way.</p>
+        </div>
+
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong">
+          <Icon name="tabler:sparkles" class="w-10 h-10 text-brand-accent mb-4" />
+          <h3 class="text-xl font-bold text-brand-text mb-3">Clean & Tidy</h3>
+          <p class="text-brand-text-muted">Leave your property cleaner than we found it. Dust sheets, vacuum up, and tidy away - it's just how we work.</p>
+        </div>
+
+        <div class="bg-brand-card rounded-2xl p-6 border border-brand-surface-strong">
+          <Icon name="tabler:message-circle" class="w-10 h-10 text-brand-success mb-4" />
+          <h3 class="text-xl font-bold text-brand-text mb-3">Clear Communication</h3>
+          <p class="text-brand-text-muted">Explain what needs doing and why, in plain English. No jargon, no surprises, just honest advice.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Area -->
+    <section class="mb-20">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-brand-text mb-4">Serving Somerset</h2>
+        <p class="text-xl text-brand-text-muted max-w-3xl mx-auto">Based in Wells, covering a 20-mile radius across Somerset</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Main Service Areas -->
+        <div class="bg-gradient-to-br from-brand-primary to-brand-primary-dark rounded-2xl p-8 text-white">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="bg-white/10 backdrop-blur-sm p-3 rounded-full">
+              <Icon name="tabler:map-pin" class="w-6 h-6 text-white" />
+            </div>
+            <h3 class="text-2xl font-bold">Primary Areas</h3>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg p-3">
+              <Icon name="tabler:check" class="w-5 h-5 flex-shrink-0" />
+              <span class="font-medium">Bath</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg p-3">
+              <Icon name="tabler:check" class="w-5 h-5 flex-shrink-0" />
+              <span class="font-medium">Frome</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg p-3">
+              <Icon name="tabler:check" class="w-5 h-5 flex-shrink-0" />
+              <span class="font-medium">Glastonbury</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg p-3">
+              <Icon name="tabler:check" class="w-5 h-5 flex-shrink-0" />
+              <span class="font-medium">Wells</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg p-3">
+              <Icon name="tabler:check" class="w-5 h-5 flex-shrink-0" />
+              <span class="font-medium">Shepton Mallet</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional Coverage -->
+        <div class="bg-gradient-to-br from-brand-accent to-brand-accent-dark rounded-2xl p-8 text-white">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="bg-white/10 backdrop-blur-sm p-3 rounded-full">
+              <Icon name="tabler:map-2" class="w-6 h-6 text-white" />
+            </div>
+            <h3 class="text-2xl font-bold">Also Serving</h3>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg p-3">
+              <Icon name="tabler:check" class="w-5 h-5 flex-shrink-0" />
+              <span class="font-medium">Street</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg p-3">
+              <Icon name="tabler:check" class="w-5 h-5 flex-shrink-0" />
+              <span class="font-medium">Radstock</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg p-3">
+              <Icon name="tabler:check" class="w-5 h-5 flex-shrink-0" />
+              <span class="font-medium">Midsomer Norton</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg p-3">
+              <Icon name="tabler:check" class="w-5 h-5 flex-shrink-0" />
+              <span class="font-medium">Castle Cary</span>
+            </div>
+            <div class="flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-lg p-3">
+              <Icon name="tabler:check" class="w-5 h-5 flex-shrink-0" />
+              <span class="font-medium">Cheddar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Outside Area Notice -->
+      <div class="mt-6 bg-brand-card rounded-2xl p-6 border border-brand-surface-strong text-center">
+        <p class="text-brand-text-muted">
+          <Icon name="tabler:info-circle" class="w-5 h-5 inline mr-2 text-brand-accent" />
+          Outside our usual area? <a href="/contact" class="text-brand-primary hover:text-brand-primary-dark font-semibold underline">Get in touch</a> - we may be able to help with larger projects.
+        </p>
+      </div>
+    </section>
   </main>
 </Layout>

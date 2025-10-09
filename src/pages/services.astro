@@ -2,231 +2,701 @@
 import Layout from '../layouts/Layout.astro';
 import { Icon } from 'astro-icon/components';
 ---
-<Layout title="Electrical Services | MET Electrical" description="Professional electrical services in Somerset including EICR testing, consumer unit upgrades, fault finding, rewires, lighting, EV chargers and more.">
-  <main class="max-w-6xl mx-auto px-4 py-16">
-    <div class="text-center mb-12">
-      <h1 class="text-3xl md:text-4xl font-bold">Our Electrical Services</h1>
-      <p class="mt-4 text-white/70 max-w-2xl mx-auto">Professional, reliable electrical services across Somerset. From emergency repairs to complete rewires, we're here to help.</p>
+<Layout title="Professional Electrical Services in Somerset | MET Electrical" description="Expert electrical services across Wells, Bath, Glastonbury and Somerset. EICR testing, rewires, consumer units, EV chargers, lighting, fault finding and emergency callouts.">
+  <main>
+    <!-- Hero Section -->
+    <section class="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="/Elec1.webp" alt="Professional electrician at work" class="w-full h-full object-cover brightness-[0.35]" />
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-dark/50 via-transparent to-brand-dark/80"></div>
+      </div>
+
+      <div class="relative z-10 max-w-5xl mx-auto px-4 text-center text-white">
+        <div class="inline-flex items-center gap-2 bg-brand-accent-subtle/90 text-brand-accent-dark px-4 py-2 rounded-full text-sm font-semibold mb-6 backdrop-blur-sm border border-brand-accent/20 fade-up">
+          <Icon name="tabler:certificate" class="w-4 h-4" />
+          NAPIT Registered • 18th Edition Qualified
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-black mb-6 fade-up delay-1 drop-shadow-lg">
+          Professional Electrical Services<br />Across Somerset
+        </h1>
+
+        <p class="text-lg md:text-xl text-white/90 mb-8 max-w-3xl mx-auto fade-up delay-2 drop-shadow-md">
+          From emergency repairs to complete rewires, we deliver safe, certified electrical work throughout Wells, Bath, Glastonbury and the surrounding areas. 24/7 emergency support available.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-4 fade-up delay-3">
+          <a href="tel:07464336661" class="btn-primary shadow-xl hover:shadow-2xl hover:scale-105">
+            <Icon name="tabler:phone" class="w-5 h-5" />
+            Call 07464 336661
+          </a>
+          <a href="/contact" class="btn-secondary shadow-xl hover:shadow-2xl hover:scale-105">
+            Request Free Quote
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-7xl mx-auto px-4 py-16">
+      <!-- EICR Testing Section -->
+      <section id="eicr-testing" class="mb-24">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="order-2 lg:order-1">
+            <div class="inline-flex items-center gap-2 bg-brand-success-subtle text-brand-success-dark px-3 py-1.5 rounded-full text-sm font-semibold mb-4">
+              <Icon name="tabler:shield-check" class="w-4 h-4" />
+              Landlord Compliance
+            </div>
+
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-brand-text">
+              <Icon name="tabler:clipboard-list" class="w-10 h-10 text-brand-primary inline-block mr-3" />
+              EICR Testing & Certification
+            </h2>
+
+            <p class="text-lg text-brand-text-muted mb-6">
+              Electrical Installation Condition Reports (EICRs) are essential safety checks required by law for rental properties every 5 years. Our comprehensive inspections identify potential hazards, test all circuits, and provide detailed certification for landlords, homeowners, and businesses.
+            </p>
+
+            <div class="bg-brand-card border border-brand-surface-strong rounded-lg p-6 mb-6">
+              <h3 class="font-bold text-lg mb-3 text-brand-primary">What's Included:</h3>
+              <ul class="space-y-2 text-brand-text-muted">
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <span>Full visual inspection of all electrical installations, wiring and consumer units</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <span>Dead and live testing of circuits using calibrated equipment</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <span>RCD protection and earth bonding verification</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <span>Comprehensive EICR certificate with observations and recommendations</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <span>Follow-up remedial work quotes for any issues found</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-brand-accent-subtle border border-brand-accent/20 rounded-lg p-5 mb-6">
+              <div class="flex items-start gap-3">
+                <Icon name="tabler:info-circle" class="w-6 h-6 text-brand-accent-dark flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-brand-accent-dark mb-1">Pricing Guide:</p>
+                  <p class="text-brand-text-muted text-sm">
+                    From £150 for standard 2-3 bedroom properties. Larger properties and commercial premises quoted individually. Same-day reports typically available.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-4">
+              <a href="/services/eicr" class="btn-primary shadow-lg hover:shadow-xl">
+                Full EICR Information
+              </a>
+              <a href="/contact" class="btn-secondary">
+                Book EICR Inspection
+              </a>
+            </div>
+          </div>
+
+          <div class="order-1 lg:order-2">
+            <img src="/gallery/project-10.jpeg" alt="Professional EICR electrical testing in progress" class="w-full rounded-2xl shadow-2xl border-4 border-white" loading="lazy" />
+            <p class="text-sm text-brand-text-muted mt-3 text-center italic">Professional EICR testing and certification</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Consumer Unit Upgrades Section -->
+      <section id="consumer-units" class="mb-24">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <img src="/gallery/project-08.jpeg" alt="Modern consumer unit installation with RCBOs and surge protection" class="w-full rounded-2xl shadow-2xl border-4 border-white" loading="lazy" />
+            <p class="text-sm text-brand-text-muted mt-3 text-center italic">Modern consumer unit with RCBOs and SPD</p>
+          </div>
+
+          <div>
+            <div class="inline-flex items-center gap-2 bg-brand-warning-subtle text-brand-warning-dark px-3 py-1.5 rounded-full text-sm font-semibold mb-4">
+              <Icon name="tabler:bolt" class="w-4 h-4" />
+              Enhanced Safety
+            </div>
+
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-brand-text">
+              <Icon name="tabler:device-tv" class="w-10 h-10 text-brand-primary inline-block mr-3" />
+              Consumer Unit Upgrades
+            </h2>
+
+            <p class="text-lg text-brand-text-muted mb-6">
+              Your consumer unit (fuse box) is the heart of your electrical system. Older units with rewirable fuses or MCBs lack modern safety features. We upgrade to the latest 18th Edition consumer units with RCBOs (individual circuit protection) and surge protection devices (SPDs) to protect your home and appliances.
+            </p>
+
+            <div class="bg-brand-card border border-brand-surface-strong rounded-lg p-6 mb-6">
+              <h3 class="font-bold text-lg mb-3 text-brand-primary">Modern Features:</h3>
+              <ul class="space-y-2 text-brand-text-muted">
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <span><strong>RCBOs:</strong> Individual circuit protection prevents entire house power loss from single fault</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <span><strong>SPD:</strong> Surge protection guards against lightning strikes and power surges</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <span><strong>AFDDs:</strong> Arc fault detection prevents electrical fires from damaged cables</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <span>Metal enclosures for fire safety compliance</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:check" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <span>Clearly labelled circuits with professional finish</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4 mb-6">
+              <div class="bg-brand-danger-subtle border border-brand-danger/20 rounded-lg p-4">
+                <Icon name="tabler:alert-triangle" class="w-6 h-6 text-brand-danger mb-2" />
+                <p class="font-semibold text-brand-danger mb-1 text-sm">Old Consumer Units:</p>
+                <p class="text-xs text-brand-text-muted">Rewirable fuses, no RCD protection, fire risk, whole-house trips</p>
+              </div>
+              <div class="bg-brand-success-subtle border border-brand-success/20 rounded-lg p-4">
+                <Icon name="tabler:shield-check" class="w-6 h-6 text-brand-success mb-2" />
+                <p class="font-semibold text-brand-success mb-1 text-sm">Modern Consumer Units:</p>
+                <p class="text-xs text-brand-text-muted">RCBOs, surge protection, arc fault detection, circuit isolation</p>
+              </div>
+            </div>
+
+            <div class="bg-brand-accent-subtle border border-brand-accent/20 rounded-lg p-5 mb-6">
+              <div class="flex items-start gap-3">
+                <Icon name="tabler:info-circle" class="w-6 h-6 text-brand-accent-dark flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-brand-accent-dark mb-1">Pricing Guide:</p>
+                  <p class="text-brand-text-muted text-sm">
+                    From £600 for standard 6-way RCBO consumer unit. Includes full installation, certification and waste removal. Typically completed in 1 day.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-4">
+              <a href="/services/consumer-units" class="btn-primary shadow-lg hover:shadow-xl">
+                Full Consumer Unit Info
+              </a>
+              <a href="/contact" class="btn-secondary">
+                Get Upgrade Quote
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fault Finding & Repairs Section -->
+      <section id="fault-finding" class="mb-24">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="order-2 lg:order-1">
+            <div class="inline-flex items-center gap-2 bg-brand-danger-subtle text-brand-danger-dark px-3 py-1.5 rounded-full text-sm font-semibold mb-4">
+              <Icon name="tabler:urgent" class="w-4 h-4" />
+              Emergency Available
+            </div>
+
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-brand-text">
+              <Icon name="tabler:search" class="w-10 h-10 text-brand-primary inline-block mr-3" />
+              Fault Finding & Repairs
+            </h2>
+
+            <p class="text-lg text-brand-text-muted mb-6">
+              Electrical faults can be frustrating and dangerous. Our systematic approach uses professional test equipment to quickly diagnose issues from tripping circuits to complete power loss. We fix faults safely and permanently, not just quick patches that fail again.
+            </p>
+
+            <div class="bg-brand-card border border-brand-surface-strong rounded-lg p-6 mb-6">
+              <h3 class="font-bold text-lg mb-3 text-brand-primary">Common Faults We Fix:</h3>
+              <div class="grid md:grid-cols-2 gap-3">
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:arrow-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <span class="text-brand-text-muted text-sm">Tripping RCDs and circuit breakers</span>
+                </div>
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:arrow-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <span class="text-brand-text-muted text-sm">Dead sockets and lighting circuits</span>
+                </div>
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:arrow-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <span class="text-brand-text-muted text-sm">Flickering lights and dimming</span>
+                </div>
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:arrow-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <span class="text-brand-text-muted text-sm">Burning smells from electrics</span>
+                </div>
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:arrow-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <span class="text-brand-text-muted text-sm">Partial power loss issues</span>
+                </div>
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:arrow-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <span class="text-brand-text-muted text-sm">Damaged cables and accessories</span>
+                </div>
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:arrow-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <span class="text-brand-text-muted text-sm">Water damaged electrics</span>
+                </div>
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:arrow-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <span class="text-brand-text-muted text-sm">Faulty appliance circuits</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-brand-warning-subtle border border-brand-warning/30 rounded-lg p-5 mb-6">
+              <div class="flex items-start gap-3">
+                <Icon name="tabler:tool" class="w-6 h-6 text-brand-warning-dark flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-brand-warning-dark mb-2">Our Diagnostic Process:</p>
+                  <ol class="space-y-1 text-brand-text-muted text-sm list-decimal list-inside">
+                    <li>Initial assessment and safety checks</li>
+                    <li>Systematic testing with calibrated equipment</li>
+                    <li>Fault isolation and pinpoint diagnosis</li>
+                    <li>Repair quote and explanation before work</li>
+                    <li>Professional repair with quality materials</li>
+                    <li>Testing and certification of completed work</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-brand-accent-subtle border border-brand-accent/20 rounded-lg p-5 mb-6">
+              <div class="flex items-start gap-3">
+                <Icon name="tabler:info-circle" class="w-6 h-6 text-brand-accent-dark flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-brand-accent-dark mb-1">Pricing Guide:</p>
+                  <p class="text-brand-text-muted text-sm">
+                    £0 emergency callout. Fault finding from £80. Repairs quoted after diagnosis. Emergency out-of-hours service available across Somerset.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-4">
+              <a href="tel:07464336661" class="btn bg-brand-danger text-white hover:bg-brand-danger-dark shadow-lg hover:shadow-xl">
+                <Icon name="tabler:urgent" class="w-5 h-5" />
+                Emergency Callout
+              </a>
+              <a href="/services/fault-finding" class="btn-secondary">
+                Learn More
+              </a>
+            </div>
+          </div>
+
+          <div class="order-1 lg:order-2">
+            <img src="/gallery/project-04.jpeg" alt="Electrical fault diagnosis and repair" class="w-full rounded-2xl shadow-2xl border-4 border-white" loading="lazy" />
+            <p class="text-sm text-brand-text-muted mt-3 text-center italic">Professional fault diagnosis and repair</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rewires Section -->
+      <section id="rewires" class="mb-24">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <img src="/gallery/project-09.jpeg" alt="Complete house rewiring project" class="w-full rounded-2xl shadow-2xl border-4 border-white" loading="lazy" />
+            <p class="text-sm text-brand-text-muted mt-3 text-center italic">Complete rewire with modern cabling</p>
+          </div>
+
+          <div>
+            <div class="inline-flex items-center gap-2 bg-brand-primary-subtle text-brand-primary-dark px-3 py-1.5 rounded-full text-sm font-semibold mb-4">
+              <Icon name="tabler:home" class="w-4 h-4" />
+              Full Certification
+            </div>
+
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-brand-text">
+              <Icon name="tabler:plug" class="w-10 h-10 text-brand-primary inline-block mr-3" />
+              Complete & Partial Rewires
+            </h2>
+
+            <p class="text-lg text-brand-text-muted mb-6">
+              Properties over 30 years old often need rewiring. Old rubber and fabric cables degrade, creating fire and shock risks. We provide full or partial rewires using modern PVC/PVC twin and earth cable, with minimal disruption to your daily life. Perfect timing with renovation projects.
+            </p>
+
+            <div class="bg-brand-card border border-brand-surface-strong rounded-lg p-6 mb-6">
+              <h3 class="font-bold text-lg mb-3 text-brand-primary">Signs You Need a Rewire:</h3>
+              <ul class="space-y-2 text-brand-text-muted">
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:alert-circle" class="w-5 h-5 text-brand-warning flex-shrink-0 mt-0.5" />
+                  <span>House built before 1990 with original wiring</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:alert-circle" class="w-5 h-5 text-brand-warning flex-shrink-0 mt-0.5" />
+                  <span>Old round pin sockets or bakelite switches</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:alert-circle" class="w-5 h-5 text-brand-warning flex-shrink-0 mt-0.5" />
+                  <span>Frequent circuit breaker trips or blown fuses</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:alert-circle" class="w-5 h-5 text-brand-warning flex-shrink-0 mt-0.5" />
+                  <span>Discoloured sockets or burning smells</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:alert-circle" class="w-5 h-5 text-brand-warning flex-shrink-0 mt-0.5" />
+                  <span>EICR report showing C1 or C2 defects</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <Icon name="tabler:alert-circle" class="w-5 h-5 text-brand-warning flex-shrink-0 mt-0.5" />
+                  <span>Planning kitchen, bathroom or extension work</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-brand-success-subtle border border-brand-success/20 rounded-lg p-5 mb-6">
+              <div class="flex items-start gap-3">
+                <Icon name="tabler:list-check" class="w-6 h-6 text-brand-success-dark flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-brand-success-dark mb-2">What's Included:</p>
+                  <ul class="space-y-1 text-brand-text-muted text-sm">
+                    <li>• Complete removal of old wiring systems</li>
+                    <li>• Modern twin and earth cable installation</li>
+                    <li>• New consumer unit with RCBOs and SPD</li>
+                    <li>• Additional sockets and USB charging points</li>
+                    <li>• Updated lighting circuits with dimmers</li>
+                    <li>• Full testing and Electrical Installation Certificate</li>
+                    <li>• Professional making good and decoration</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-brand-accent-subtle border border-brand-accent/20 rounded-lg p-5 mb-6">
+              <div class="flex items-start gap-3">
+                <Icon name="tabler:info-circle" class="w-6 h-6 text-brand-accent-dark flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-brand-accent-dark mb-1">Pricing Guide:</p>
+                  <p class="text-brand-text-muted text-sm">
+                    Full rewires from £3,500 (2-bed) to £6,000+ (4-bed+). Partial rewires from £1,200. Survey and detailed quote provided free. Typical project: 5-10 days.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-4">
+              <a href="/services/rewires" class="btn-primary shadow-lg hover:shadow-xl">
+                Rewiring Information
+              </a>
+              <a href="/contact" class="btn-secondary">
+                Book Free Survey
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Lighting Solutions Section -->
+      <section id="lighting" class="mb-24">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="order-2 lg:order-1">
+            <div class="inline-flex items-center gap-2 bg-brand-warning-subtle text-brand-warning-dark px-3 py-1.5 rounded-full text-sm font-semibold mb-4">
+              <Icon name="tabler:sparkles" class="w-4 h-4" />
+              Design & Install
+            </div>
+
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-brand-text">
+              <Icon name="tabler:bulb" class="w-10 h-10 text-brand-primary inline-block mr-3" />
+              Lighting Design & Installation
+            </h2>
+
+            <p class="text-lg text-brand-text-muted mb-6">
+              Transform your home with professional lighting solutions. From energy-efficient LED downlights to stunning outdoor security lighting, we design and install lighting that enhances your property's aesthetics, safety and functionality. Smart home integration available.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-4 mb-6">
+              <div class="bg-brand-card border border-brand-surface-strong rounded-lg p-4">
+                <Icon name="tabler:home-bolt" class="w-8 h-8 text-brand-primary mb-2" />
+                <h4 class="font-semibold mb-2">Indoor Lighting</h4>
+                <ul class="space-y-1 text-sm text-brand-text-muted">
+                  <li>• LED downlight installation</li>
+                  <li>• Feature pendant lights</li>
+                  <li>• Under-cabinet kitchen lighting</li>
+                  <li>• Dimmer switches & smart controls</li>
+                  <li>• Bathroom IP-rated lighting</li>
+                  <li>• Loft conversion lighting</li>
+                </ul>
+              </div>
+
+              <div class="bg-brand-card border border-brand-surface-strong rounded-lg p-4">
+                <Icon name="tabler:plant" class="w-8 h-8 text-brand-success mb-2" />
+                <h4 class="font-semibold mb-2">Outdoor Lighting</h4>
+                <ul class="space-y-1 text-sm text-brand-text-muted">
+                  <li>• Security floodlights with PIR</li>
+                  <li>• Garden path illumination</li>
+                  <li>• Decking & patio lighting</li>
+                  <li>• Motion-activated systems</li>
+                  <li>• Dusk-to-dawn sensors</li>
+                  <li>• External socket installation</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="bg-brand-card border border-brand-surface-strong rounded-lg p-6 mb-6">
+              <h3 class="font-bold text-lg mb-3 text-brand-primary">Popular Projects:</h3>
+              <div class="space-y-3">
+                <div class="flex items-start gap-3 pb-3 border-b border-brand-surface-strong last:border-0 last:pb-0">
+                  <Icon name="tabler:arrow-badge-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <div>
+                    <p class="font-semibold text-brand-text text-sm">Kitchen Downlight Upgrade</p>
+                    <p class="text-xs text-brand-text-muted">Replace old fluorescent tubes with modern LED downlights and under-cabinet strips</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3 pb-3 border-b border-brand-surface-strong last:border-0 last:pb-0">
+                  <Icon name="tabler:arrow-badge-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <div>
+                    <p class="font-semibold text-brand-text text-sm">Garden Security Lighting</p>
+                    <p class="text-xs text-brand-text-muted">PIR floodlights and pathway lighting for enhanced security and aesthetics</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <Icon name="tabler:arrow-badge-right" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <div>
+                    <p class="font-semibold text-brand-text text-sm">Smart Home Lighting</p>
+                    <p class="text-xs text-brand-text-muted">Integration with Alexa, Google Home, or Hue systems for app control</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-brand-accent-subtle border border-brand-accent/20 rounded-lg p-5 mb-6">
+              <div class="flex items-start gap-3">
+                <Icon name="tabler:info-circle" class="w-6 h-6 text-brand-accent-dark flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-brand-accent-dark mb-1">Pricing Guide:</p>
+                  <p class="text-brand-text-muted text-sm">
+                    LED downlights from £60 each installed. Security floodlights from £120. Garden lighting projects from £400. Free design consultation and lighting plan.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-4">
+              <a href="/services/lighting" class="btn-primary shadow-lg hover:shadow-xl">
+                Lighting Services
+              </a>
+              <a href="/contact" class="btn-secondary">
+                Design Consultation
+              </a>
+            </div>
+          </div>
+
+          <div class="order-1 lg:order-2 space-y-4">
+            <img src="/gallery/project-07.jpeg" alt="Modern LED downlighting in loft conversion" class="w-full rounded-2xl shadow-2xl border-4 border-white" loading="lazy" />
+            <div class="grid grid-cols-2 gap-4">
+              <img src="/gallery/project-17.jpeg" alt="Exterior security floodlighting" class="w-full rounded-lg shadow-lg" loading="lazy" />
+              <img src="/gallery/project-18.jpeg" alt="Motion-activated outdoor lighting" class="w-full rounded-lg shadow-lg" loading="lazy" />
+            </div>
+            <p class="text-sm text-brand-text-muted text-center italic">Professional indoor and outdoor lighting installations</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- EV Charger Installation Section -->
+      <section id="ev-chargers" class="mb-24">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <div class="inline-flex items-center gap-2 bg-brand-success-subtle text-brand-success-dark px-3 py-1.5 rounded-full text-sm font-semibold mb-4">
+              <Icon name="tabler:leaf" class="w-4 h-4" />
+              Eco-Friendly
+            </div>
+
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-brand-text">
+              <Icon name="tabler:car" class="w-10 h-10 text-brand-primary inline-block mr-3" />
+              EV Charger Installation
+            </h2>
+
+            <p class="text-lg text-brand-text-muted mb-6">
+              Charge your electric vehicle at home with professional EV charging point installation. We're approved installers for all major brands including Easee, Ohme, Zappi, Andersen and Tesla. Full installation includes supply upgrade assessment, cable routing, mounting and commissioning.
+            </p>
+
+            <div class="bg-brand-card border border-brand-surface-strong rounded-lg p-6 mb-6">
+              <h3 class="font-bold text-lg mb-3 text-brand-primary">Why Install an EV Charger:</h3>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:bolt" class="w-5 h-5 text-brand-warning flex-shrink-0 mt-0.5" />
+                  <div>
+                    <p class="font-semibold text-sm">Faster Charging</p>
+                    <p class="text-xs text-brand-text-muted">7kW home chargers are 3x faster than 3-pin plug</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:coin" class="w-5 h-5 text-brand-success flex-shrink-0 mt-0.5" />
+                  <div>
+                    <p class="font-semibold text-sm">Lower Running Costs</p>
+                    <p class="text-xs text-brand-text-muted">Charge overnight on cheaper electricity tariffs</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:shield-check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                  <div>
+                    <p class="font-semibold text-sm">Safe & Legal</p>
+                    <p class="text-xs text-brand-text-muted">Certified installation meets Building Regs Part P</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-2">
+                  <Icon name="tabler:home-up" class="w-5 h-5 text-brand-accent flex-shrink-0 mt-0.5" />
+                  <div>
+                    <p class="font-semibold text-sm">Property Value</p>
+                    <p class="text-xs text-brand-text-muted">EV chargers increase home desirability</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-brand-primary-subtle border border-brand-primary/20 rounded-lg p-5 mb-6">
+              <div class="flex items-start gap-3">
+                <Icon name="tabler:checklist" class="w-6 h-6 text-brand-primary-dark flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-brand-primary-dark mb-2">Installation Process:</p>
+                  <ol class="space-y-1 text-brand-text-muted text-sm">
+                    <li><strong>1. Survey:</strong> Check existing electrical capacity and parking arrangements</li>
+                    <li><strong>2. Grant Application:</strong> We handle OZEV grant paperwork (if eligible)</li>
+                    <li><strong>3. Supply Upgrade:</strong> Install dedicated circuit from consumer unit</li>
+                    <li><strong>4. Charger Install:</strong> Mount and commission your chosen EV charger</li>
+                    <li><strong>5. Certification:</strong> Provide Building Regs certificate and user training</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-brand-warning-subtle border border-brand-warning/30 rounded-lg p-4 mb-6">
+              <div class="flex items-start gap-3">
+                <Icon name="tabler:star" class="w-6 h-6 text-brand-warning-dark flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-brand-warning-dark mb-1 text-sm">Popular Brands We Install:</p>
+                  <p class="text-xs text-brand-text-muted">Easee • Ohme • Zappi • Andersen • Tesla • Project EV • Sync EV</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-brand-accent-subtle border border-brand-accent/20 rounded-lg p-5 mb-6">
+              <div class="flex items-start gap-3">
+                <Icon name="tabler:info-circle" class="w-6 h-6 text-brand-accent-dark flex-shrink-0" />
+                <div>
+                  <p class="font-semibold text-brand-accent-dark mb-1">Pricing Guide:</p>
+                  <p class="text-brand-text-muted text-sm">
+                    From £899 fully installed (including 7kW charger, cable, mounting post if needed). Free survey and quote. Typical installation: 1 day. OZEV grant support available.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-4">
+              <a href="/services/ev-chargers" class="btn-primary shadow-lg hover:shadow-xl">
+                EV Charger Details
+              </a>
+              <a href="/contact" class="btn-secondary">
+                Book Free Survey
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Additional Services Section -->
+      <section class="bg-brand-card rounded-2xl p-8 md:p-12 border border-brand-surface-strong shadow-xl mb-24">
+        <h2 class="text-3xl font-bold mb-4 text-center">Additional Electrical Services</h2>
+        <p class="text-center text-brand-text-muted mb-8">We offer many more services beyond our core specialties. Contact us to discuss your specific electrical needs.</p>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <Icon name="tabler:shield-check" class="w-8 h-8 text-brand-success" />
+              <h3 class="text-xl font-semibold">Safety & Compliance</h3>
+            </div>
+            <ul class="space-y-2 text-brand-text-muted">
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Smoke & heat alarm installation (Building Regs)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Surge protection device (SPD) upgrades</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Main earthing and bonding updates</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>PAT testing for businesses</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Emergency lighting systems</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <Icon name="tabler:home-cog" class="w-8 h-8 text-brand-accent" />
+              <h3 class="text-xl font-semibold">Home Improvements</h3>
+            </div>
+            <ul class="space-y-2 text-brand-text-muted">
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Kitchen electrical installations</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Bathroom electrical work (IP-rated)</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Home extension electrical design</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Additional sockets and USB points</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Shower and cooker circuit installation</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <Icon name="tabler:building" class="w-8 h-8 text-brand-warning" />
+              <h3 class="text-xl font-semibold">Commercial Services</h3>
+            </div>
+            <ul class="space-y-2 text-brand-text-muted">
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Office electrical installations</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Retail lighting and power</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Commercial EICR testing</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Emergency electrical repairs</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="tabler:check" class="w-5 h-5 text-brand-primary flex-shrink-0 mt-0.5" />
+                <span>Planned maintenance contracts</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
     </div>
-
-    <!-- Main Services Grid -->
-    <section class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
-      <!-- EICR Testing -->
-      <div class="rounded-lg bg-white/5 p-6 border border-white/10 hover:border-brand-yellow/30 transition">
-        <div class="flex items-center gap-3 mb-4">
-          <Icon name="tabler:clipboard-list" class="w-8 h-8 text-brand-yellow" />
-          <h3 class="text-xl font-semibold">EICR Testing</h3>
-        </div>
-        <p class="text-white/70 mb-4">Electrical Installation Condition Reports for landlords and homeowners. Required every 5 years for rental properties.</p>
-        <ul class="text-sm text-white/60 space-y-1 mb-4">
-          <li>• Comprehensive safety inspections</li>
-          <li>• Full certification provided</li>
-          <li>• Landlord compliance</li>
-          <li>• Fast report turnaround</li>
-        </ul>
-        <a href="/services/eicr" class="btn-primary text-sm">Learn More</a>
-      </div>
-
-      <!-- Consumer Unit Upgrades -->
-      <div class="rounded-lg bg-white/5 p-6 border border-white/10 hover:border-brand-yellow/30 transition">
-        <div class="flex items-center gap-3 mb-4">
-          <Icon name="tabler:device-tv" class="w-8 h-8 text-brand-yellow" />
-          <h3 class="text-xl font-semibold">Consumer Unit Upgrades</h3>
-        </div>
-        <p class="text-white/70 mb-4">Modern, safer electrical protection with RCBOs and surge protection devices.</p>
-        <ul class="text-sm text-white/60 space-y-1 mb-4">
-          <li>• Enhanced safety features</li>
-          <li>• RCBOs & SPD installation</li>
-          <li>• Tidy, professional work</li>
-          <li>• Full certification</li>
-        </ul>
-        <a href="/services/consumer-units" class="btn-primary text-sm">Learn More</a>
-      </div>
-
-      <!-- Fault Finding -->
-      <div class="rounded-lg bg-white/5 p-6 border border-white/10 hover:border-brand-yellow/30 transition">
-        <div class="flex items-center gap-3 mb-4">
-          <Icon name="tabler:search" class="w-8 h-8 text-brand-yellow" />
-          <h3 class="text-xl font-semibold">Fault Finding & Repairs</h3>
-        </div>
-        <p class="text-white/70 mb-4">Quick diagnosis and safe repairs for electrical faults and circuit problems.</p>
-        <ul class="text-sm text-white/60 space-y-1 mb-4">
-          <li>• Rapid fault diagnosis</li>
-          <li>• Emergency call-outs</li>
-          <li>• Tripping circuit fixes</li>
-          <li>• Professional repairs</li>
-        </ul>
-        <a href="/services/fault-finding" class="btn-primary text-sm">Learn More</a>
-      </div>
-
-      <!-- Rewires -->
-      <div class="rounded-lg bg-white/5 p-6 border border-white/10 hover:border-brand-yellow/30 transition">
-        <div class="flex items-center gap-3 mb-4">
-          <Icon name="tabler:plug" class="w-8 h-8 text-brand-yellow" />
-          <h3 class="text-xl font-semibold">Rewires</h3>
-        </div>
-        <p class="text-white/70 mb-4">Complete or partial rewiring for older properties with outdated electrical systems.</p>
-        <ul class="text-sm text-white/60 space-y-1 mb-4">
-          <li>• Full house rewires</li>
-          <li>• Partial circuit updates</li>
-          <li>• Modern cable installation</li>
-          <li>• Minimal disruption</li>
-        </ul>
-        <a href="/services/rewires" class="btn-primary text-sm">Learn More</a>
-      </div>
-
-      <!-- Lighting -->
-      <div class="rounded-lg bg-white/5 p-6 border border-white/10 hover:border-brand-yellow/30 transition">
-        <div class="flex items-center gap-3 mb-4">
-          <Icon name="tabler:bulb" class="w-8 h-8 text-brand-yellow" />
-          <h3 class="text-xl font-semibold">Lighting Solutions</h3>
-        </div>
-        <p class="text-white/70 mb-4">Indoor, outdoor, security and garden lighting installation and design.</p>
-        <ul class="text-sm text-white/60 space-y-1 mb-4">
-          <li>• LED lighting upgrades</li>
-          <li>• Security lighting</li>
-          <li>• Garden illumination</li>
-          <li>• Smart lighting systems</li>
-        </ul>
-        <a href="/services/lighting" class="btn-primary text-sm">Learn More</a>
-      </div>
-
-      <!-- EV Chargers -->
-      <div class="rounded-lg bg-white/5 p-6 border border-white/10 hover:border-brand-yellow/30 transition">
-        <div class="flex items-center gap-3 mb-4">
-          <Icon name="tabler:car" class="w-8 h-8 text-brand-yellow" />
-          <h3 class="text-xl font-semibold">EV Charger Installation</h3>
-        </div>
-        <p class="text-white/70 mb-4">Electric vehicle charging point installation for your home or business.</p>
-        <ul class="text-sm text-white/60 space-y-1 mb-4">
-          <li>• Home charging points</li>
-          <li>• Commercial installations</li>
-          <li>• Grant scheme assistance</li>
-          <li>• All major brands</li>
-        </ul>
-        <a href="/services/ev-chargers" class="btn-primary text-sm">Learn More</a>
-      </div>
-    </section>
-
-    <!-- Additional Services -->
-    <section class="bg-white/5 rounded-lg p-8 border border-white/10">
-      <h2 class="text-2xl font-bold mb-6">Additional Services</h2>
-      <div class="grid md:grid-cols-2 gap-6">
-        <div>
-          <h3 class="text-lg font-semibold mb-3 text-brand-yellow">Safety & Compliance</h3>
-          <ul class="space-y-2 text-white/80">
-            <li class="flex items-start gap-2"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-brand-yellow"></span> Smoke & heat alarm installation</li>
-            <li class="flex items-start gap-2"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-brand-yellow"></span> Surge protection devices</li>
-            <li class="flex items-start gap-2"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-brand-yellow"></span> Earthing & bonding updates</li>
-            <li class="flex items-start gap-2"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-brand-yellow"></span> PAT testing services</li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="text-lg font-semibold mb-3 text-brand-yellow">Project Work</h3>
-          <ul class="space-y-2 text-white/80">
-            <li class="flex items-start gap-2"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-brand-yellow"></span> New kitchen installations</li>
-            <li class="flex items-start gap-2"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-brand-yellow"></span> Bathroom electrical work</li>
-            <li class="flex items-start gap-2"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-brand-yellow"></span> Home extensions</li>
-            <li class="flex items-start gap-2"><span class="mt-1 inline-block h-2 w-2 rounded-full bg-brand-yellow"></span> Commercial installations</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Why Choose Us -->
-    <section class="mt-16 text-center">
-      <h2 class="text-2xl font-bold mb-8">Why Choose MET Electrical</h2>
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="p-6">
-          <Icon name="tabler:certificate" class="w-12 h-12 text-brand-yellow mx-auto mb-4" />
-          <h3 class="font-semibold mb-2">Fully Qualified</h3>
-          <p class="text-white/70 text-sm">18th Edition qualified and NAPIT registered</p>
-        </div>
-        <div class="p-6">
-          <Icon name="tabler:clock" class="w-12 h-12 text-brand-yellow mx-auto mb-4" />
-          <h3 class="font-semibold mb-2">Responsive Service</h3>
-          <p class="text-white/70 text-sm">Emergency call-outs and rapid response times</p>
-        </div>
-        <div class="p-6">
-          <Icon name="tabler:shield-check" class="w-12 h-12 text-brand-yellow mx-auto mb-4" />
-          <h3 class="font-semibold mb-2">Fully Insured</h3>
-          <p class="text-white/70 text-sm">£5m public liability insurance and transparent pricing</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Work Gallery Section -->
-    <section class="mt-16">
-      <h2 class="text-2xl font-bold text-center mb-8">Our Professional Work</h2>
-      <div class="grid md:grid-cols-3 gap-6 mb-8">
-        <!-- Main featured image -->
-        <div class="md:col-span-2 rounded-lg overflow-hidden">
-          <img src="/Elec1.webp" alt="Professional electrician working on consumer unit" class="w-full h-64 md:h-80 object-cover" />
-        </div>
-        
-        <!-- Placeholder gallery items -->
-        <div class="space-y-4">
-          <div class="bg-white/5 rounded-lg border border-white/10 h-[calc(50%-8px)] flex items-center justify-center text-white/40">
-            <div class="text-center">
-              <Icon name="tabler:photo" class="w-8 h-8 mx-auto mb-2" />
-              <p class="text-xs">Consumer Unit</p>
-              <p class="text-xs">Upgrades</p>
-            </div>
-          </div>
-          <div class="bg-white/5 rounded-lg border border-white/10 h-[calc(50%-8px)] flex items-center justify-center text-white/40">
-            <div class="text-center">
-              <Icon name="tabler:photo" class="w-8 h-8 mx-auto mb-2" />
-              <p class="text-xs">Lighting</p>
-              <p class="text-xs">Installation</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      
-      <!-- Additional gallery row -->
-      <div class="grid md:grid-cols-4 gap-4">
-        <div class="bg-white/5 rounded-lg border border-white/10 aspect-video flex items-center justify-center text-white/40">
-          <div class="text-center">
-            <Icon name="tabler:photo" class="w-6 h-6 mx-auto mb-1" />
-            <p class="text-xs">EICR Testing</p>
-          </div>
-        </div>
-        <div class="bg-white/5 rounded-lg border border-white/10 aspect-video flex items-center justify-center text-white/40">
-          <div class="text-center">
-            <Icon name="tabler:photo" class="w-6 h-6 mx-auto mb-1" />
-            <p class="text-xs">Rewiring</p>
-          </div>
-        </div>
-        <div class="bg-white/5 rounded-lg border border-white/10 aspect-video flex items-center justify-center text-white/40">
-          <div class="text-center">
-            <Icon name="tabler:photo" class="w-6 h-6 mx-auto mb-1" />
-            <p class="text-xs">EV Chargers</p>
-          </div>
-        </div>
-        <div class="bg-white/5 rounded-lg border border-white/10 aspect-video flex items-center justify-center text-white/40">
-          <div class="text-center">
-            <Icon name="tabler:photo" class="w-6 h-6 mx-auto mb-1" />
-            <p class="text-xs">Fault Finding</p>
-          </div>
-        </div>
-      </div>
-      
-      <p class="text-center text-white/60 text-sm mt-6">
-        Professional, tidy installations across Somerset. All work certified to current safety standards.
-      </p>
-    </section>
-
-    <!-- Call to Action -->
-    <section class="mt-16 text-center bg-brand-blue/10 rounded-lg p-8 border border-brand-blue/20">
-      <h2 class="text-2xl font-bold mb-4">Need an Electrician?</h2>
-      <p class="text-white/70 mb-6 max-w-2xl mx-auto">Get a free quote for your electrical work. Emergency support available out of hours across Somerset.</p>
-      <div class="flex flex-wrap justify-center gap-4">
-        <a href="tel:07464336661" class="btn-primary">Call 07464 336661</a>
-        <a href="/contact" class="btn-secondary">Request Quote</a>
-        <a href="https://wa.me/447464336661?text=Hi%20MET%20Electrical%2C%20I%27d%20like%20a%20quote" class="btn bg-green-600 text-white hover:bg-green-500">
-          <Icon name="tabler:brand-whatsapp" class="w-5 h-5 mr-1" /> WhatsApp +44 7464 336661
-        </a>
-      </div>
-    </section>
   </main>
 </Layout>
