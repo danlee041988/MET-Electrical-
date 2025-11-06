@@ -52,7 +52,7 @@ import { Icon } from 'astro-icon/components';
         </div>
         <div class="flex gap-3">
           <button type="submit" class="btn-primary">Request a quote</button>
-          <a href="https://wa.me/447464336661?text=Hi%20MET%20Electrical%2C%20I%27d%20like%20a%20quote" class="btn gap-2 bg-green-600 text-white hover:bg-green-500">WhatsApp us</a>
+          <a href="https://wa.me/447464336661?text=Hi%20MET%20Electrical%2C%20I%27d%20like%20a%20quote" class="btn gap-2 bg-green-600 text-white hover:bg-green-500" rel="noopener noreferrer">WhatsApp us</a>
         </div>
       </form>
       <aside class="space-y-6">
@@ -76,7 +76,7 @@ import { Icon } from 'astro-icon/components';
               style="border:0;" 
               allowfullscreen="" 
               loading="lazy" 
-              referrerpolicy="no-referrer-when-downgrade"
+              referrerpolicy="strict-origin-when-cross-origin"
               title="MET Electrical Service Area - Somerset"
               class="rounded-lg">
             </iframe>
